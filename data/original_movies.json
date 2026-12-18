@@ -1,0 +1,290 @@
+[
+ {
+  "title": "Inception",
+  "year": 2010,
+  "genre": "Sci-Fi, Thriller",
+  "rating": 8.8,
+  "cast": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page",
+  "overview": "A thief who steals secrets by entering people's dreams is hired to plant an idea in a target's mind.",
+  "review": "Mind-bending and beautifully shot; you will want to watch it twice."
+ },
+ {
+  "title": "Interstellar",
+  "year": 2014,
+  "genre": "Sci-Fi, Drama",
+  "rating": 8.7,
+  "cast": "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+  "overview": "Astronauts travel through a wormhole to find a new home for humanity as Earth's crops fail.",
+  "review": "Epic and emotional, with a score that stays with you."
+ },
+ {
+  "title": "The Matrix",
+  "year": 1999,
+  "genre": "Sci-Fi, Action",
+  "rating": 8.7,
+  "cast": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss",
+  "overview": "A hacker discovers that reality is a simulation and joins a rebellion against the machines.",
+  "review": "Groundbreaking action and a story that makes you question reality."
+ },
+ {
+  "title": "Toy Story",
+  "year": 1995,
+  "genre": "Animation, Family",
+  "rating": 8.3,
+  "cast": "Tom Hanks, Tim Allen, Don Rickles",
+  "overview": "A cowboy doll feels threatened when a new space ranger toy arrives in a boy's room.",
+  "review": "Warm, funny and full of heart for kids and adults alike."
+ },
+ {
+  "title": "Finding Nemo",
+  "year": 2003,
+  "genre": "Animation, Family",
+  "rating": 8.2,
+  "cast": "Albert Brooks, Ellen DeGeneres, Alexander Gould",
+  "overview": "A timid clownfish crosses the ocean to rescue his son.",
+  "review": "A colorful, touching adventure about a father's love."
+ },
+ {
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "genre": "Drama",
+  "rating": 9.3,
+  "cast": "Tim Robbins, Morgan Freeman, Bob Gunton",
+  "overview": "A banker wrongly jailed for murder finds hope and friendship over decades in prison.",
+  "review": "A quiet, powerful story about hope that lifts you up."
+ },
+ {
+  "title": "The Godfather",
+  "year": 1972,
+  "genre": "Crime, Drama",
+  "rating": 9.2,
+  "cast": "Marlon Brando, Al Pacino, James Caan",
+  "overview": "The aging head of a crime family hands control of the empire to his reluctant son.",
+  "review": "Slow-burning, masterful storytelling about family and power."
+ },
+ {
+  "title": "The Dark Knight",
+  "year": 2008,
+  "genre": "Action, Crime",
+  "rating": 9.0,
+  "cast": "Christian Bale, Heath Ledger, Aaron Eckhart",
+  "overview": "Batman faces the Joker, a chaotic criminal who pushes Gotham City to its limits.",
+  "review": "Dark and intense, with an unforgettable villain."
+ },
+ {
+  "title": "Forrest Gump",
+  "year": 1994,
+  "genre": "Drama, Romance",
+  "rating": 8.8,
+  "cast": "Tom Hanks, Robin Wright, Gary Sinise",
+  "overview": "A kind man with a low IQ unknowingly takes part in major moments of American history.",
+  "review": "Gentle, moving and quietly funny; a real feel-good classic."
+ },
+ {
+  "title": "Parasite",
+  "year": 2019,
+  "genre": "Thriller, Drama",
+  "rating": 8.5,
+  "cast": "Song Kang-ho, Lee Sun-kyun, Cho Yeo-jeong",
+  "overview": "A poor family schemes to get jobs in a wealthy household, with unexpected consequences.",
+  "review": "Sharp, darkly funny and full of surprises."
+ },
+ {
+  "title": "Spirited Away",
+  "year": 2001,
+  "genre": "Animation, Fantasy",
+  "rating": 8.6,
+  "cast": "Rumi Hiiragi, Miyu Irino, Mari Natsuki",
+  "overview": "A girl wanders into a world of spirits and must work in a bathhouse to free her parents.",
+  "review": "Imaginative and magical; every frame feels hand-crafted."
+ },
+ {
+  "title": "The Lion King",
+  "year": 1994,
+  "genre": "Animation, Family",
+  "rating": 8.5,
+  "cast": "Matthew Broderick, Jeremy Irons, James Earl Jones",
+  "overview": "A young lion prince flees after his father's death and later returns to reclaim his kingdom.",
+  "review": "A timeless, emotional story with wonderful songs."
+ },
+ {
+  "title": "Mad Max: Fury Road",
+  "year": 2015,
+  "genre": "Action, Sci-Fi",
+  "rating": 8.1,
+  "cast": "Tom Hardy, Charlize Theron, Nicholas Hoult",
+  "overview": "In a desert wasteland, a drifter and a rebel driver flee a tyrant in one long chase.",
+  "review": "Non-stop, breathtaking action with very little dialogue."
+ },
+ {
+  "title": "La La Land",
+  "year": 2016,
+  "genre": "Romance, Musical",
+  "rating": 8.0,
+  "cast": "Ryan Gosling, Emma Stone, John Legend",
+  "overview": "A jazz pianist and an aspiring actress fall in love while chasing their dreams in Los Angeles.",
+  "review": "Dreamy and romantic with a bittersweet, memorable ending."
+ },
+ {
+  "title": "The Grand Budapest Hotel",
+  "year": 2014,
+  "genre": "Comedy, Adventure",
+  "rating": 8.1,
+  "cast": "Ralph Fiennes, Tony Revolori, F. Murray Abraham",
+  "overview": "A legendary hotel concierge and his young lobby boy are pulled into the theft of a priceless painting.",
+  "review": "Quirky, stylish and laugh-out-loud funny."
+ },
+ {
+  "title": "Whiplash",
+  "year": 2014,
+  "genre": "Drama, Music",
+  "rating": 8.5,
+  "cast": "Miles Teller, J.K. Simmons, Melissa Benoist",
+  "overview": "A young drummer is pushed to his limits by a ruthless music teacher.",
+  "review": "Tense and electrifying; you will be gripping your seat."
+ },
+ {
+  "title": "Get Out",
+  "year": 2017,
+  "genre": "Horror, Thriller",
+  "rating": 7.7,
+  "cast": "Daniel Kaluuya, Allison Williams, Bradley Whitford",
+  "overview": "A young man visiting his girlfriend's family slowly uncovers a disturbing secret.",
+  "review": "Clever, creepy social thriller that keeps you guessing."
+ },
+ {
+  "title": "Coco",
+  "year": 2017,
+  "genre": "Animation, Family",
+  "rating": 8.4,
+  "cast": "Anthony Gonzalez, Gael Garcia Bernal, Benjamin Bratt",
+  "overview": "A boy who dreams of becoming a musician enters the Land of the Dead to uncover his family's history.",
+  "review": "Colorful and full of music; keep tissues nearby."
+ },
+ {
+  "title": "The Martian",
+  "year": 2015,
+  "genre": "Sci-Fi, Adventure",
+  "rating": 8.0,
+  "cast": "Matt Damon, Jessica Chastain, Chiwetel Ejiofor",
+  "overview": "An astronaut stranded on Mars uses science and humor to survive until rescue.",
+  "review": "Funny, optimistic and a joy for science lovers."
+ },
+ {
+  "title": "Arrival",
+  "year": 2016,
+  "genre": "Sci-Fi, Drama",
+  "rating": 7.9,
+  "cast": "Amy Adams, Jeremy Renner, Forest Whitaker",
+  "overview": "A linguist works to communicate with alien visitors before fear pushes the world toward war.",
+  "review": "Thoughtful and moving; a slow-burn sci-fi that rewards patience."
+ },
+ {
+  "title": "Back to the Future",
+  "year": 1985,
+  "genre": "Sci-Fi, Comedy",
+  "rating": 8.5,
+  "cast": "Michael J. Fox, Christopher Lloyd, Lea Thompson",
+  "overview": "A teenager is sent thirty years into the past in a time-traveling car and must make sure his parents fall in love.",
+  "review": "Pure fun: clever, fast and endlessly rewatchable."
+ },
+ {
+  "title": "Amelie",
+  "year": 2001,
+  "genre": "Romance, Comedy",
+  "rating": 8.3,
+  "cast": "Audrey Tautou, Mathieu Kassovitz, Rufus",
+  "overview": "A shy Parisian waitress secretly improves the lives of the people around her while searching for love.",
+  "review": "Charming, whimsical and uplifting."
+ },
+ {
+  "title": "Gladiator",
+  "year": 2000,
+  "genre": "Action, Drama",
+  "rating": 8.5,
+  "cast": "Russell Crowe, Joaquin Phoenix, Connie Nielsen",
+  "overview": "A betrayed Roman general becomes a gladiator and seeks revenge on the corrupt emperor.",
+  "review": "Grand, gritty and emotional with a powerful lead."
+ },
+ {
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "genre": "Thriller, Crime",
+  "rating": 8.6,
+  "cast": "Jodie Foster, Anthony Hopkins, Scott Glenn",
+  "overview": "A young FBI trainee asks an imprisoned psychiatrist for help in catching a serial killer.",
+  "review": "Chilling and suspenseful with unforgettable performances."
+ },
+ {
+  "title": "Up",
+  "year": 2009,
+  "genre": "Animation, Adventure",
+  "rating": 8.3,
+  "cast": "Ed Asner, Jordan Nagai, Christopher Plummer",
+  "overview": "An elderly widower ties balloons to his house and flies to South America with an unexpected young stowaway.",
+  "review": "The opening alone will make you cry; the rest will make you smile."
+ },
+ {
+  "title": "Knives Out",
+  "year": 2019,
+  "genre": "Mystery, Comedy",
+  "rating": 7.9,
+  "cast": "Daniel Craig, Chris Evans, Ana de Armas",
+  "overview": "A detective investigates the death of a wealthy novelist surrounded by a family of suspects.",
+  "review": "A witty, twisty whodunit that is great fun to guess along with."
+ },
+ {
+  "title": "Everything Everywhere All at Once",
+  "year": 2022,
+  "genre": "Sci-Fi, Comedy",
+  "rating": 7.8,
+  "cast": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan",
+  "overview": "A laundromat owner is pulled across parallel universes to stop a threat that could unravel reality.",
+  "review": "Wild, inventive and surprisingly touching."
+ },
+ {
+  "title": "The Pursuit of Happyness",
+  "year": 2006,
+  "genre": "Drama",
+  "rating": 8.0,
+  "cast": "Will Smith, Jaden Smith, Thandiwe Newton",
+  "overview": "A struggling salesman and his young son face homelessness while he works toward a career in finance.",
+  "review": "Inspiring and heartfelt, anchored by a warm father-son bond."
+ },
+ {
+  "title": "Dune",
+  "year": 2021,
+  "genre": "Sci-Fi, Adventure",
+  "rating": 8.0,
+  "cast": "Timothee Chalamet, Rebecca Ferguson, Oscar Isaac",
+  "overview": "A noble young heir travels to a dangerous desert planet to protect his family and its people.",
+  "review": "Visually stunning and immersive on a big screen."
+ },
+ {
+  "title": "Paddington 2",
+  "year": 2017,
+  "genre": "Family, Comedy",
+  "rating": 7.8,
+  "cast": "Ben Whishaw, Hugh Bonneville, Sally Hawkins",
+  "overview": "A polite bear is wrongly jailed for a theft and his adoptive family works to prove his innocence.",
+  "review": "Sweet, funny and kind-hearted; pure comfort viewing."
+ },
+ {
+  "title": "Your Name",
+  "year": 2016,
+  "genre": "Animation, Romance",
+  "rating": 8.4,
+  "cast": "Ryunosuke Kamiki, Mone Kamishiraishi, Ryo Narita",
+  "overview": "Two teenagers mysteriously swap bodies and try to find each other across distance and time.",
+  "review": "Gorgeous animation and a romance that hits hard."
+ },
+ {
+  "title": "Oppenheimer",
+  "year": 2023,
+  "genre": "Drama, History",
+  "rating": 8.3,
+  "cast": "Cillian Murphy, Emily Blunt, Matt Damon",
+  "overview": "The story of the physicist who led the creation of the first atomic bomb and of its aftermath.",
+  "review": "Dense, intense and gripping; a big, serious drama."
+ }
+]

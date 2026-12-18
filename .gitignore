@@ -1,0 +1,22 @@
+# secrets
+.env
+backend/.env
+# environments and dependencies
+.venv/
+node_modules/
+# build output and runtime state (rebuilt by SETUP.bat / first run)
+frontend/dist/
+.run/
+.cache/
+backend/.runtime/
+*.db
+*.sqlite3
+.chroma/
+# caches and test output
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+tests/e2e/screens/
+.coverage
+*.log

@@ -1,0 +1,4840 @@
+[
+ {
+  "id": "inception-2010",
+  "title": "Inception",
+  "year": 2010,
+  "genres": [
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "cast": [
+   "Leonardo DiCaprio",
+   "Joseph Gordon-Levitt",
+   "Elliot Page"
+  ],
+  "synopsis": "A thief who steals secrets by entering people's dreams is hired to plant an idea in a target's mind.",
+  "language": "English",
+  "runtime_min": 148,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.8,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "dreams",
+   "heist",
+   "subconscious",
+   "reality"
+  ],
+  "mood": [
+   "mind-bending",
+   "cerebral",
+   "thrilling",
+   "stylish"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Mind-bending and beautifully shot; you will want to watch it twice.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "interstellar-2014",
+  "title": "Interstellar",
+  "year": 2014,
+  "genres": [
+   "Sci-Fi",
+   "Drama"
+  ],
+  "cast": [
+   "Matthew McConaughey",
+   "Anne Hathaway",
+   "Jessica Chastain"
+  ],
+  "synopsis": "Astronauts travel through a wormhole to find a new home for humanity as Earth's crops fail.",
+  "language": "English",
+  "runtime_min": 169,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.7,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "space",
+   "wormhole",
+   "time dilation",
+   "father daughter",
+   "survival of humanity"
+  ],
+  "mood": [
+   "epic",
+   "emotional",
+   "cerebral",
+   "awe"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:none",
+   "scary:mild",
+   "themes:loss"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Epic and emotional, with a score that stays with you.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-matrix-1999",
+  "title": "The Matrix",
+  "year": 1999,
+  "genres": [
+   "Sci-Fi",
+   "Action"
+  ],
+  "cast": [
+   "Keanu Reeves",
+   "Laurence Fishburne",
+   "Carrie-Anne Moss"
+  ],
+  "synopsis": "A hacker discovers that reality is a simulation and joins a rebellion against the machines.",
+  "language": "English",
+  "runtime_min": 136,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.7,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "simulation",
+   "hacker",
+   "rebellion",
+   "philosophy"
+  ],
+  "mood": [
+   "thrilling",
+   "cerebral",
+   "stylish",
+   "intense"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Groundbreaking action and a story that makes you question reality.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "toy-story-1995",
+  "title": "Toy Story",
+  "year": 1995,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "cast": [
+   "Tom Hanks",
+   "Tim Allen",
+   "Don Rickles"
+  ],
+  "synopsis": "A cowboy doll feels threatened when a new space ranger toy arrives in a boy's room.",
+  "language": "English",
+  "runtime_min": 81,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.3,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "toys",
+   "friendship",
+   "rivalry",
+   "childhood"
+  ],
+  "mood": [
+   "heartwarming",
+   "playful",
+   "funny",
+   "nostalgic"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Warm, funny and full of heart for kids and adults alike.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "finding-nemo-2003",
+  "title": "Finding Nemo",
+  "year": 2003,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "cast": [
+   "Albert Brooks",
+   "Ellen DeGeneres",
+   "Alexander Gould"
+  ],
+  "synopsis": "A timid clownfish crosses the ocean to rescue his son.",
+  "language": "English",
+  "runtime_min": 100,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.2,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "ocean",
+   "father son",
+   "rescue",
+   "friendship"
+  ],
+  "mood": [
+   "heartwarming",
+   "adventurous",
+   "emotional",
+   "playful"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "A colorful, touching adventure about a father's love.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-shawshank-redemption-1994",
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "genres": [
+   "Drama"
+  ],
+  "cast": [
+   "Tim Robbins",
+   "Morgan Freeman",
+   "Bob Gunton"
+  ],
+  "synopsis": "A banker wrongly jailed for murder finds hope and friendship over decades in prison.",
+  "language": "English",
+  "runtime_min": 142,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 9.3,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "prison",
+   "friendship",
+   "perseverance",
+   "injustice"
+  ],
+  "mood": [
+   "hopeful",
+   "inspiring",
+   "emotional",
+   "bittersweet"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "A quiet, powerful story about hope that lifts you up.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-godfather-1972",
+  "title": "The Godfather",
+  "year": 1972,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "cast": [
+   "Marlon Brando",
+   "Al Pacino",
+   "James Caan"
+  ],
+  "synopsis": "The aging head of a crime family hands control of the empire to his reluctant son.",
+  "language": "English",
+  "runtime_min": 175,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 9.2,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "mafia",
+   "family",
+   "power",
+   "succession"
+  ],
+  "mood": [
+   "dark",
+   "epic",
+   "gritty",
+   "suspenseful"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Slow-burning, masterful storytelling about family and power.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-dark-knight-2008",
+  "title": "The Dark Knight",
+  "year": 2008,
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "cast": [
+   "Christian Bale",
+   "Heath Ledger",
+   "Aaron Eckhart"
+  ],
+  "synopsis": "Batman faces the Joker, a chaotic criminal who pushes Gotham City to its limits.",
+  "language": "English",
+  "runtime_min": 152,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 9.0,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "superhero",
+   "vigilante",
+   "chaos",
+   "crime"
+  ],
+  "mood": [
+   "dark",
+   "intense",
+   "thrilling",
+   "gritty"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Dark and intense, with an unforgettable villain.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "forrest-gump-1994",
+  "title": "Forrest Gump",
+  "year": 1994,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "cast": [
+   "Tom Hanks",
+   "Robin Wright",
+   "Gary Sinise"
+  ],
+  "synopsis": "A kind man with a low IQ unknowingly takes part in major moments of American history.",
+  "language": "English",
+  "runtime_min": 142,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.8,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "american history",
+   "friendship",
+   "love",
+   "destiny"
+  ],
+  "mood": [
+   "heartwarming",
+   "uplifting",
+   "nostalgic",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "language:mild",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Gentle, moving and quietly funny; a real feel-good classic.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "parasite-2019",
+  "title": "Parasite",
+  "year": 2019,
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "cast": [
+   "Song Kang-ho",
+   "Lee Sun-kyun",
+   "Cho Yeo-jeong"
+  ],
+  "synopsis": "A poor family schemes to get jobs in a wealthy household, with unexpected consequences.",
+  "language": "Korean",
+  "runtime_min": 132,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.5,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "class",
+   "social satire",
+   "deception",
+   "family"
+  ],
+  "mood": [
+   "dark",
+   "suspenseful",
+   "stylish",
+   "gritty"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Sharp, darkly funny and full of surprises.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "spirited-away-2001",
+  "title": "Spirited Away",
+  "year": 2001,
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "cast": [
+   "Rumi Hiiragi",
+   "Miyu Irino",
+   "Mari Natsuki"
+  ],
+  "synopsis": "A girl wanders into a world of spirits and must work in a bathhouse to free her parents.",
+  "language": "Japanese",
+  "runtime_min": 125,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.6,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "spirits",
+   "coming of age",
+   "bathhouse",
+   "magic"
+  ],
+  "mood": [
+   "whimsical",
+   "awe",
+   "adventurous",
+   "thoughtful"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Imaginative and magical; every frame feels hand-crafted.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-lion-king-1994",
+  "title": "The Lion King",
+  "year": 1994,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "cast": [
+   "Matthew Broderick",
+   "Jeremy Irons",
+   "James Earl Jones"
+  ],
+  "synopsis": "A young lion prince flees after his father's death and later returns to reclaim his kingdom.",
+  "language": "English",
+  "runtime_min": 88,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.5,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "kingdom",
+   "grief",
+   "responsibility",
+   "animals"
+  ],
+  "mood": [
+   "emotional",
+   "epic",
+   "heartwarming",
+   "nostalgic"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild",
+   "themes:parent death"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "A timeless, emotional story with wonderful songs.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "mad-max-fury-road-2015",
+  "title": "Mad Max: Fury Road",
+  "year": 2015,
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "cast": [
+   "Tom Hardy",
+   "Charlize Theron",
+   "Nicholas Hoult"
+  ],
+  "synopsis": "In a desert wasteland, a drifter and a rebel driver flee a tyrant in one long chase.",
+  "language": "English",
+  "runtime_min": 120,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.1,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "chase",
+   "post-apocalypse",
+   "desert",
+   "rebellion"
+  ],
+  "mood": [
+   "intense",
+   "thrilling",
+   "gritty",
+   "adrenaline"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Non-stop, breathtaking action with very little dialogue.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "la-la-land-2016",
+  "title": "La La Land",
+  "year": 2016,
+  "genres": [
+   "Romance",
+   "Musical"
+  ],
+  "cast": [
+   "Ryan Gosling",
+   "Emma Stone",
+   "John Legend"
+  ],
+  "synopsis": "A jazz pianist and an aspiring actress fall in love while chasing their dreams in Los Angeles.",
+  "language": "English",
+  "runtime_min": 128,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.0,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "jazz",
+   "los angeles",
+   "dreams",
+   "musical"
+  ],
+  "mood": [
+   "romantic",
+   "bittersweet",
+   "nostalgic",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Dreamy and romantic with a bittersweet, memorable ending.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-grand-budapest-hotel-2014",
+  "title": "The Grand Budapest Hotel",
+  "year": 2014,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "cast": [
+   "Ralph Fiennes",
+   "Tony Revolori",
+   "F. Murray Abraham"
+  ],
+  "synopsis": "A legendary hotel concierge and his young lobby boy are pulled into the theft of a priceless painting.",
+  "language": "English",
+  "runtime_min": 99,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.1,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "hotel",
+   "heist",
+   "europe",
+   "caper"
+  ],
+  "mood": [
+   "quirky",
+   "stylish",
+   "funny",
+   "playful"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Quirky, stylish and laugh-out-loud funny.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "whiplash-2014",
+  "title": "Whiplash",
+  "year": 2014,
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "cast": [
+   "Miles Teller",
+   "J.K. Simmons",
+   "Melissa Benoist"
+  ],
+  "synopsis": "A young drummer is pushed to his limits by a ruthless music teacher.",
+  "language": "English",
+  "runtime_min": 106,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.5,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "drumming",
+   "obsession",
+   "mentor",
+   "ambition"
+  ],
+  "mood": [
+   "intense",
+   "tense",
+   "inspiring",
+   "gritty"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Tense and electrifying; you will be gripping your seat.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "get-out-2017",
+  "title": "Get Out",
+  "year": 2017,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "cast": [
+   "Daniel Kaluuya",
+   "Allison Williams",
+   "Bradley Whitford"
+  ],
+  "synopsis": "A young man visiting his girlfriend's family slowly uncovers a disturbing secret.",
+  "language": "English",
+  "runtime_min": 104,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 7.7,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "social thriller",
+   "race",
+   "hypnosis",
+   "secret"
+  ],
+  "mood": [
+   "suspenseful",
+   "scary",
+   "dark",
+   "thoughtful"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Clever, creepy social thriller that keeps you guessing.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "coco-2017",
+  "title": "Coco",
+  "year": 2017,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "cast": [
+   "Anthony Gonzalez",
+   "Gael Garcia Bernal",
+   "Benjamin Bratt"
+  ],
+  "synopsis": "A boy who dreams of becoming a musician enters the Land of the Dead to uncover his family's history.",
+  "language": "English",
+  "runtime_min": 105,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.4,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "family",
+   "music",
+   "day of the dead",
+   "memory"
+  ],
+  "mood": [
+   "heartwarming",
+   "emotional",
+   "tearjerker",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild",
+   "themes:death"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Colorful and full of music; keep tissues nearby.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-martian-2015",
+  "title": "The Martian",
+  "year": 2015,
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "cast": [
+   "Matt Damon",
+   "Jessica Chastain",
+   "Chiwetel Ejiofor"
+  ],
+  "synopsis": "An astronaut stranded on Mars uses science and humor to survive until rescue.",
+  "language": "English",
+  "runtime_min": 144,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.0,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "mars",
+   "survival",
+   "science",
+   "rescue"
+  ],
+  "mood": [
+   "hopeful",
+   "funny",
+   "uplifting",
+   "inspiring"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Funny, optimistic and a joy for science lovers.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "arrival-2016",
+  "title": "Arrival",
+  "year": 2016,
+  "genres": [
+   "Sci-Fi",
+   "Drama"
+  ],
+  "cast": [
+   "Amy Adams",
+   "Jeremy Renner",
+   "Forest Whitaker"
+  ],
+  "synopsis": "A linguist works to communicate with alien visitors before fear pushes the world toward war.",
+  "language": "English",
+  "runtime_min": 116,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 7.9,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "aliens",
+   "language",
+   "time",
+   "first contact"
+  ],
+  "mood": [
+   "thoughtful",
+   "melancholic",
+   "cerebral",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "themes:grief"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Thoughtful and moving; a slow-burn sci-fi that rewards patience.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "back-to-the-future-1985",
+  "title": "Back to the Future",
+  "year": 1985,
+  "genres": [
+   "Sci-Fi",
+   "Comedy"
+  ],
+  "cast": [
+   "Michael J. Fox",
+   "Christopher Lloyd",
+   "Lea Thompson"
+  ],
+  "synopsis": "A teenager is sent thirty years into the past in a time-traveling car and must make sure his parents fall in love.",
+  "language": "English",
+  "runtime_min": 116,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.5,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "time travel",
+   "1980s",
+   "parents",
+   "inventor"
+  ],
+  "mood": [
+   "playful",
+   "funny",
+   "nostalgic",
+   "adventurous"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Pure fun: clever, fast and endlessly rewatchable.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "amelie-2001",
+  "title": "Amelie",
+  "year": 2001,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "cast": [
+   "Audrey Tautou",
+   "Mathieu Kassovitz",
+   "Rufus"
+  ],
+  "synopsis": "A shy Parisian waitress secretly improves the lives of the people around her while searching for love.",
+  "language": "French",
+  "runtime_min": 122,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.3,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "paris",
+   "kindness",
+   "romance",
+   "eccentric"
+  ],
+  "mood": [
+   "whimsical",
+   "quirky",
+   "romantic",
+   "uplifting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "sexual:moderate",
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Charming, whimsical and uplifting.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "gladiator-2000",
+  "title": "Gladiator",
+  "year": 2000,
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "cast": [
+   "Russell Crowe",
+   "Joaquin Phoenix",
+   "Connie Nielsen"
+  ],
+  "synopsis": "A betrayed Roman general becomes a gladiator and seeks revenge on the corrupt emperor.",
+  "language": "English",
+  "runtime_min": 155,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.5,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "rome",
+   "revenge",
+   "arena",
+   "empire"
+  ],
+  "mood": [
+   "epic",
+   "gritty",
+   "emotional",
+   "intense"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Grand, gritty and emotional with a powerful lead.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-silence-of-the-lambs-1991",
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "genres": [
+   "Thriller",
+   "Crime"
+  ],
+  "cast": [
+   "Jodie Foster",
+   "Anthony Hopkins",
+   "Scott Glenn"
+  ],
+  "synopsis": "A young FBI trainee asks an imprisoned psychiatrist for help in catching a serial killer.",
+  "language": "English",
+  "runtime_min": 118,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.6,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "serial killer",
+   "fbi",
+   "psychological"
+  ],
+  "mood": [
+   "dark",
+   "suspenseful",
+   "scary",
+   "intense"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Chilling and suspenseful with unforgettable performances.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "up-2009",
+  "title": "Up",
+  "year": 2009,
+  "genres": [
+   "Animation",
+   "Adventure"
+  ],
+  "cast": [
+   "Ed Asner",
+   "Jordan Nagai",
+   "Christopher Plummer"
+  ],
+  "synopsis": "An elderly widower ties balloons to his house and flies to South America with an unexpected young stowaway.",
+  "language": "English",
+  "runtime_min": 96,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.3,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "balloons",
+   "widower",
+   "friendship",
+   "adventure"
+  ],
+  "mood": [
+   "emotional",
+   "heartwarming",
+   "tearjerker",
+   "adventurous"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild",
+   "themes:grief"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "The opening alone will make you cry; the rest will make you smile.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "knives-out-2019",
+  "title": "Knives Out",
+  "year": 2019,
+  "genres": [
+   "Mystery",
+   "Comedy"
+  ],
+  "cast": [
+   "Daniel Craig",
+   "Chris Evans",
+   "Ana de Armas"
+  ],
+  "synopsis": "A detective investigates the death of a wealthy novelist surrounded by a family of suspects.",
+  "language": "English",
+  "runtime_min": 130,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 7.9,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "whodunit",
+   "murder mystery",
+   "wealthy family",
+   "detective"
+  ],
+  "mood": [
+   "funny",
+   "suspenseful",
+   "playful",
+   "stylish"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "A witty, twisty whodunit that is great fun to guess along with.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "everything-everywhere-all-at-once-2022",
+  "title": "Everything Everywhere All at Once",
+  "year": 2022,
+  "genres": [
+   "Sci-Fi",
+   "Comedy"
+  ],
+  "cast": [
+   "Michelle Yeoh",
+   "Stephanie Hsu",
+   "Ke Huy Quan"
+  ],
+  "synopsis": "A laundromat owner is pulled across parallel universes to stop a threat that could unravel reality.",
+  "language": "English",
+  "runtime_min": 139,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 7.8,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "multiverse",
+   "mother daughter",
+   "absurd",
+   "kung fu"
+  ],
+  "mood": [
+   "quirky",
+   "emotional",
+   "mind-bending",
+   "uplifting"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Wild, inventive and surprisingly touching.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-pursuit-of-happyness-2006",
+  "title": "The Pursuit of Happyness",
+  "year": 2006,
+  "genres": [
+   "Drama"
+  ],
+  "cast": [
+   "Will Smith",
+   "Jaden Smith",
+   "Thandiwe Newton"
+  ],
+  "synopsis": "A struggling salesman and his young son face homelessness while he works toward a career in finance.",
+  "language": "English",
+  "runtime_min": 117,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.0,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "homelessness",
+   "father son",
+   "perseverance",
+   "finance"
+  ],
+  "mood": [
+   "inspiring",
+   "hopeful",
+   "emotional",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "themes:poverty"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Inspiring and heartfelt, anchored by a warm father-son bond.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "dune-2021",
+  "title": "Dune",
+  "year": 2021,
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "cast": [
+   "Timothee Chalamet",
+   "Rebecca Ferguson",
+   "Oscar Isaac"
+  ],
+  "synopsis": "A noble young heir travels to a dangerous desert planet to protect his family and its people.",
+  "language": "English",
+  "runtime_min": 155,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.0,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "desert planet",
+   "prophecy",
+   "political intrigue",
+   "spice"
+  ],
+  "mood": [
+   "epic",
+   "awe",
+   "stylish",
+   "suspenseful"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Visually stunning and immersive on a big screen.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "paddington-2-2017",
+  "title": "Paddington 2",
+  "year": 2017,
+  "genres": [
+   "Family",
+   "Comedy"
+  ],
+  "cast": [
+   "Ben Whishaw",
+   "Hugh Bonneville",
+   "Sally Hawkins"
+  ],
+  "synopsis": "A polite bear is wrongly jailed for a theft and his adoptive family works to prove his innocence.",
+  "language": "English",
+  "runtime_min": 103,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 7.8,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "bear",
+   "prison",
+   "family",
+   "kindness"
+  ],
+  "mood": [
+   "heartwarming",
+   "comforting",
+   "funny",
+   "uplifting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Sweet, funny and kind-hearted; pure comfort viewing.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "your-name-2016",
+  "title": "Your Name",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Romance"
+  ],
+  "cast": [
+   "Ryunosuke Kamiki",
+   "Mone Kamishiraishi",
+   "Ryo Narita"
+  ],
+  "synopsis": "Two teenagers mysteriously swap bodies and try to find each other across distance and time.",
+  "language": "Japanese",
+  "runtime_min": 106,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.4,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "body swap",
+   "time",
+   "small town",
+   "comet"
+  ],
+  "mood": [
+   "romantic",
+   "emotional",
+   "awe",
+   "bittersweet"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "themes:disaster"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Gorgeous animation and a romance that hits hard.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "oppenheimer-2023",
+  "title": "Oppenheimer",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "cast": [
+   "Cillian Murphy",
+   "Emily Blunt",
+   "Matt Damon"
+  ],
+  "synopsis": "The story of the physicist who led the creation of the first atomic bomb and of its aftermath.",
+  "language": "English",
+  "runtime_min": 180,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": 8.3,
+  "rating_source": "original notebook, approximate demo value",
+  "tags": [
+   "atomic bomb",
+   "physics",
+   "history",
+   "politics"
+  ],
+  "mood": [
+   "intense",
+   "dark",
+   "epic",
+   "thoughtful"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "language:moderate",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": "Dense, intense and gripping; a big, serious drama.",
+  "source": "Original notebook (Movie_RAG_LangGraph, agentic-rag-workshop); overlay fields are editorial",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "blade-runner-2049-2017",
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "genres": [
+   "Sci-Fi",
+   "Drama",
+   "Mystery"
+  ],
+  "cast": [
+   "Ryan Gosling",
+   "Harrison Ford",
+   "Ana de Armas"
+  ],
+  "synopsis": "A replicant officer who hunts old android models uncovers a buried secret that could upend the fragile order of a future city, and sets out to find a missing former colleague.",
+  "language": "English",
+  "runtime_min": 164,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "replicants",
+   "dystopia",
+   "identity",
+   "android"
+  ],
+  "mood": [
+   "melancholic",
+   "cerebral",
+   "stylish",
+   "awe"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "sexual:moderate",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "blade-runner-1982",
+  "title": "Blade Runner",
+  "year": 1982,
+  "genres": [
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "cast": [
+   "Harrison Ford",
+   "Rutger Hauer",
+   "Sean Young"
+  ],
+  "synopsis": "In a rain-soaked future city, a retired hunter is called back to track down four artificial humans who have escaped and returned to Earth.",
+  "language": "English",
+  "runtime_min": 117,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "replicants",
+   "noir",
+   "dystopia",
+   "android"
+  ],
+  "mood": [
+   "dark",
+   "melancholic",
+   "stylish",
+   "cerebral"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "ex-machina-2014",
+  "title": "Ex Machina",
+  "year": 2014,
+  "genres": [
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "cast": [
+   "Domhnall Gleeson",
+   "Alicia Vikander",
+   "Oscar Isaac"
+  ],
+  "synopsis": "A young programmer is invited to a reclusive founder's remote home to test whether his newest humanoid creation can truly think and feel.",
+  "language": "English",
+  "runtime_min": 108,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "artificial intelligence",
+   "turing test",
+   "isolation",
+   "manipulation"
+  ],
+  "mood": [
+   "suspenseful",
+   "cerebral",
+   "dark",
+   "tense"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "sexual:moderate",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "gravity-2013",
+  "title": "Gravity",
+  "year": 2013,
+  "genres": [
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "cast": [
+   "Sandra Bullock",
+   "George Clooney",
+   "Ed Harris"
+  ],
+  "synopsis": "A medical engineer on her first shuttle mission is left drifting in orbit after debris destroys her craft, and must find a way back to Earth with very little oxygen and fuel.",
+  "language": "English",
+  "runtime_min": 91,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "space",
+   "survival",
+   "debris",
+   "orbit"
+  ],
+  "mood": [
+   "tense",
+   "awe",
+   "intense",
+   "thrilling"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:none",
+   "scary:moderate",
+   "themes:grief"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "contact-1997",
+  "title": "Contact",
+  "year": 1997,
+  "genres": [
+   "Sci-Fi",
+   "Drama"
+  ],
+  "cast": [
+   "Jodie Foster",
+   "Matthew McConaughey",
+   "Tom Skerritt"
+  ],
+  "synopsis": "A radio astronomer who has spent years listening for alien signals finally detects a message, and must face a world divided over what to do about it.",
+  "language": "English",
+  "runtime_min": 150,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "radio signal",
+   "faith and science",
+   "alien message",
+   "first contact"
+  ],
+  "mood": [
+   "hopeful",
+   "thoughtful",
+   "awe",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "themes:faith"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "moon-2009",
+  "title": "Moon",
+  "year": 2009,
+  "genres": [
+   "Sci-Fi",
+   "Drama",
+   "Mystery"
+  ],
+  "cast": [
+   "Sam Rockwell",
+   "Kevin Spacey",
+   "Dominique McElligott"
+  ],
+  "synopsis": "A lone worker nearing the end of a long contract on a lunar mining base begins to suspect that nothing about his situation is what he was told.",
+  "language": "English",
+  "runtime_min": 97,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "lunar base",
+   "isolation",
+   "identity",
+   "clone"
+  ],
+  "mood": [
+   "melancholic",
+   "thoughtful",
+   "suspenseful",
+   "cerebral"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-prestige-2006",
+  "title": "The Prestige",
+  "year": 2006,
+  "genres": [
+   "Mystery",
+   "Drama",
+   "Thriller"
+  ],
+  "cast": [
+   "Christian Bale",
+   "Hugh Jackman",
+   "Michael Caine"
+  ],
+  "synopsis": "Two rival stage magicians in Victorian London push their feud to ever darker extremes as each tries to perform the ultimate illusion.",
+  "language": "English",
+  "runtime_min": 130,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "stage magic",
+   "rivalry",
+   "obsession",
+   "twist"
+  ],
+  "mood": [
+   "suspenseful",
+   "dark",
+   "cerebral",
+   "stylish"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "memento-2000",
+  "title": "Memento",
+  "year": 2000,
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "cast": [
+   "Guy Pearce",
+   "Carrie-Anne Moss",
+   "Joe Pantoliano"
+  ],
+  "synopsis": "A man who cannot form new memories uses notes, photographs and tattoos to hunt for the person who harmed his wife.",
+  "language": "English",
+  "runtime_min": 113,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "memory loss",
+   "revenge",
+   "nonlinear",
+   "noir"
+  ],
+  "mood": [
+   "tense",
+   "cerebral",
+   "dark",
+   "mind-bending"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "pulp-fiction-1994",
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "cast": [
+   "John Travolta",
+   "Samuel L. Jackson",
+   "Uma Thurman"
+  ],
+  "synopsis": "Several loosely connected stories of hitmen, a boxer and a gangster's wife intersect in sharp, darkly funny episodes across Los Angeles.",
+  "language": "English",
+  "runtime_min": 154,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "hitmen",
+   "nonlinear",
+   "los angeles",
+   "dark comedy"
+  ],
+  "mood": [
+   "stylish",
+   "gritty",
+   "funny",
+   "dark"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "goodfellas-1990",
+  "title": "Goodfellas",
+  "year": 1990,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Biography"
+  ],
+  "cast": [
+   "Ray Liotta",
+   "Robert De Niro",
+   "Joe Pesci"
+  ],
+  "synopsis": "A young man is drawn into a mob crew in New York and enjoys years of money and status before the lifestyle begins to unravel around him.",
+  "language": "English",
+  "runtime_min": 145,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "mafia",
+   "rise and fall",
+   "new york",
+   "loyalty"
+  ],
+  "mood": [
+   "gritty",
+   "intense",
+   "dark",
+   "stylish"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "schindler-s-list-1993",
+  "title": "Schindler's List",
+  "year": 1993,
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "cast": [
+   "Liam Neeson",
+   "Ben Kingsley",
+   "Ralph Fiennes"
+  ],
+  "synopsis": "A businessman in occupied Poland slowly turns his factory into a refuge, using his money and influence to save hundreds of people from deportation.",
+  "language": "English",
+  "runtime_min": 195,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "holocaust",
+   "world war ii",
+   "courage",
+   "true story"
+  ],
+  "mood": [
+   "emotional",
+   "dark",
+   "thoughtful",
+   "somber"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "sexual:moderate",
+   "themes:genocide"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "saving-private-ryan-1998",
+  "title": "Saving Private Ryan",
+  "year": 1998,
+  "genres": [
+   "War",
+   "Drama",
+   "Action"
+  ],
+  "cast": [
+   "Tom Hanks",
+   "Matt Damon",
+   "Tom Sizemore"
+  ],
+  "synopsis": "After the Normandy landings, a squad of soldiers is sent behind enemy lines to bring home a paratrooper whose brothers have all been killed.",
+  "language": "English",
+  "runtime_min": 169,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "world war ii",
+   "d-day",
+   "rescue mission",
+   "soldiers"
+  ],
+  "mood": [
+   "intense",
+   "gritty",
+   "emotional",
+   "tense"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "good-will-hunting-1997",
+  "title": "Good Will Hunting",
+  "year": 1997,
+  "genres": [
+   "Drama"
+  ],
+  "cast": [
+   "Robin Williams",
+   "Matt Damon",
+   "Ben Affleck"
+  ],
+  "synopsis": "A gifted young janitor with a troubled past is steered toward therapy and a better life by a grieving counselor and his loyal friends.",
+  "language": "English",
+  "runtime_min": 126,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "genius",
+   "therapy",
+   "friendship",
+   "working class"
+  ],
+  "mood": [
+   "emotional",
+   "uplifting",
+   "hopeful",
+   "heartwarming"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "dead-poets-society-1989",
+  "title": "Dead Poets Society",
+  "year": 1989,
+  "genres": [
+   "Drama"
+  ],
+  "cast": [
+   "Robin Williams",
+   "Robert Sean Leonard",
+   "Ethan Hawke"
+  ],
+  "synopsis": "An unconventional English teacher at a strict boys' school inspires his students to think for themselves, with consequences none of them expected.",
+  "language": "English",
+  "runtime_min": 128,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "boarding school",
+   "poetry",
+   "teacher",
+   "conformity"
+  ],
+  "mood": [
+   "inspiring",
+   "emotional",
+   "nostalgic",
+   "bittersweet"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "themes:suicide"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-intouchables-2011",
+  "title": "The Intouchables",
+  "year": 2011,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "cast": [
+   "Francois Cluzet",
+   "Omar Sy",
+   "Anne Le Ny"
+  ],
+  "synopsis": "A wealthy man paralysed in an accident hires an irreverent young man from the suburbs as his carer, and an unlikely friendship transforms them both.",
+  "language": "French",
+  "runtime_min": 112,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "friendship",
+   "caregiver",
+   "paris",
+   "class"
+  ],
+  "mood": [
+   "uplifting",
+   "funny",
+   "heartwarming",
+   "feel-good"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "life-is-beautiful-1997",
+  "title": "Life Is Beautiful",
+  "year": 1997,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "War"
+  ],
+  "cast": [
+   "Roberto Benigni",
+   "Nicoletta Braschi",
+   "Giorgio Cantarini"
+  ],
+  "synopsis": "An Italian bookshop owner uses humour and imagination to shield his young son from the horrors of a wartime camp.",
+  "language": "Italian",
+  "runtime_min": 116,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "father son",
+   "world war ii",
+   "imagination",
+   "italy"
+  ],
+  "mood": [
+   "heartwarming",
+   "emotional",
+   "tearjerker",
+   "bittersweet"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "themes:holocaust"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "cinema-paradiso-1988",
+  "title": "Cinema Paradiso",
+  "year": 1988,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "cast": [
+   "Philippe Noiret",
+   "Salvatore Cascio",
+   "Jacques Perrin"
+  ],
+  "synopsis": "A celebrated filmmaker looks back on his Sicilian childhood and the village projectionist who taught him to love the movies.",
+  "language": "Italian",
+  "runtime_min": 124,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "cinema",
+   "sicily",
+   "mentor",
+   "first love"
+  ],
+  "mood": [
+   "nostalgic",
+   "bittersweet",
+   "heartwarming",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "amadeus-1984",
+  "title": "Amadeus",
+  "year": 1984,
+  "genres": [
+   "Drama",
+   "Music",
+   "History"
+  ],
+  "cast": [
+   "F. Murray Abraham",
+   "Tom Hulce",
+   "Elizabeth Berridge"
+  ],
+  "synopsis": "An aging court composer recalls his envy of a brilliant, childish young musician whose effortless genius he can never match.",
+  "language": "English",
+  "runtime_min": 160,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "mozart",
+   "jealousy",
+   "classical music",
+   "vienna"
+  ],
+  "mood": [
+   "dark",
+   "stylish",
+   "emotional",
+   "epic"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "pan-s-labyrinth-2006",
+  "title": "Pan's Labyrinth",
+  "year": 2006,
+  "genres": [
+   "Fantasy",
+   "Drama",
+   "War"
+  ],
+  "cast": [
+   "Ivana Baquero",
+   "Sergi Lopez",
+   "Maribel Verdu"
+  ],
+  "synopsis": "In 1944 Spain a young girl escapes the cruelty of her stepfather into a strange underground world where she is set three impossible tasks.",
+  "language": "Spanish",
+  "runtime_min": 118,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "fairy tale",
+   "spanish civil war",
+   "fauns",
+   "resistance"
+  ],
+  "mood": [
+   "dark",
+   "whimsical",
+   "melancholic",
+   "awe"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "princess-mononoke-1997",
+  "title": "Princess Mononoke",
+  "year": 1997,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure"
+  ],
+  "cast": [
+   "Yoji Matsuda",
+   "Yuriko Ishida",
+   "Yuko Tanaka"
+  ],
+  "synopsis": "A young warrior caught in a conflict between a forest's animal gods and an expanding ironworking settlement searches for a way for both to survive.",
+  "language": "Japanese",
+  "runtime_min": 134,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "nature",
+   "forest spirits",
+   "iron town",
+   "war"
+  ],
+  "mood": [
+   "epic",
+   "awe",
+   "thoughtful",
+   "intense"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "my-neighbor-totoro-1988",
+  "title": "My Neighbor Totoro",
+  "year": 1988,
+  "genres": [
+   "Animation",
+   "Family",
+   "Fantasy"
+  ],
+  "cast": [
+   "Noriko Hidaka",
+   "Chika Sakamoto",
+   "Hitoshi Takagi"
+  ],
+  "synopsis": "Two young sisters move to the countryside with their father to be near their ill mother and befriend gentle forest spirits living near their new home.",
+  "language": "Japanese",
+  "runtime_min": 86,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "countryside",
+   "sisters",
+   "forest spirit",
+   "childhood"
+  ],
+  "mood": [
+   "comforting",
+   "heartwarming",
+   "whimsical",
+   "nostalgic"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "howl-s-moving-castle-2004",
+  "title": "Howl's Moving Castle",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Romance"
+  ],
+  "cast": [
+   "Chieko Baisho",
+   "Takuya Kimura",
+   "Akihiro Miwa"
+  ],
+  "synopsis": "A shy young hat-maker cursed with an old woman's body takes refuge in a wizard's walking castle and gets drawn into his fight against a kingdom at war.",
+  "language": "Japanese",
+  "runtime_min": 119,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "wizard",
+   "curse",
+   "castle",
+   "war"
+  ],
+  "mood": [
+   "whimsical",
+   "romantic",
+   "awe",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "inside-out-2015",
+  "title": "Inside Out",
+  "year": 2015,
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "cast": [
+   "Amy Poehler",
+   "Phyllis Smith",
+   "Bill Hader"
+  ],
+  "synopsis": "An eleven-year-old girl's feelings, personified inside her head, struggle to guide her through a difficult move to a new city.",
+  "language": "English",
+  "runtime_min": 95,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "emotions",
+   "childhood",
+   "moving house",
+   "memory"
+  ],
+  "mood": [
+   "emotional",
+   "heartwarming",
+   "funny",
+   "tearjerker"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "themes:sadness"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "wall-e-2008",
+  "title": "WALL-E",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Sci-Fi",
+   "Family"
+  ],
+  "cast": [
+   "Ben Burtt",
+   "Elissa Knight",
+   "Jeff Garlin"
+  ],
+  "synopsis": "A lonely waste-collecting robot on an abandoned Earth meets a sleek probe robot and follows her into space, where his small acts of curiosity may change humanity's future.",
+  "language": "English",
+  "runtime_min": 98,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "robot",
+   "environment",
+   "space",
+   "love story"
+  ],
+  "mood": [
+   "heartwarming",
+   "hopeful",
+   "romantic",
+   "awe"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-incredibles-2004",
+  "title": "The Incredibles",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Family",
+   "Action"
+  ],
+  "cast": [
+   "Craig T. Nelson",
+   "Holly Hunter",
+   "Samuel L. Jackson"
+  ],
+  "synopsis": "A family of former superheroes living quietly in the suburbs is pulled back into action when a mysterious enemy begins hunting heroes down.",
+  "language": "English",
+  "runtime_min": 115,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "superheroes",
+   "family",
+   "secret identity",
+   "retirement"
+  ],
+  "mood": [
+   "playful",
+   "funny",
+   "thrilling",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "ratatouille-2007",
+  "title": "Ratatouille",
+  "year": 2007,
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "cast": [
+   "Patton Oswalt",
+   "Lou Romano",
+   "Ian Holm"
+  ],
+  "synopsis": "A rat with a gifted sense of taste teams up with a clumsy kitchen worker to chase a dream of becoming a great chef in a famous Paris restaurant.",
+  "language": "English",
+  "runtime_min": 111,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "cooking",
+   "paris",
+   "rat",
+   "dreams"
+  ],
+  "mood": [
+   "heartwarming",
+   "whimsical",
+   "funny",
+   "uplifting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "spider-man-into-the-spider-verse-2018",
+  "title": "Spider-Man: Into the Spider-Verse",
+  "year": 2018,
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure"
+  ],
+  "cast": [
+   "Shameik Moore",
+   "Jake Johnson",
+   "Hailee Steinfeld"
+  ],
+  "synopsis": "A Brooklyn teenager who gains spider powers discovers that other spider-people from different dimensions have been pulled into his world, and he must learn quickly from them.",
+  "language": "English",
+  "runtime_min": 117,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "superhero",
+   "multiverse",
+   "teen",
+   "comic style"
+  ],
+  "mood": [
+   "stylish",
+   "thrilling",
+   "funny",
+   "uplifting"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "die-hard-1988",
+  "title": "Die Hard",
+  "year": 1988,
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "cast": [
+   "Bruce Willis",
+   "Alan Rickman",
+   "Bonnie Bedelia"
+  ],
+  "synopsis": "A New York police officer visiting his estranged wife on Christmas Eve is the only one able to stop a gang of thieves who seize her company's skyscraper.",
+  "language": "English",
+  "runtime_min": 132,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "skyscraper",
+   "hostage",
+   "christmas",
+   "one man"
+  ],
+  "mood": [
+   "thrilling",
+   "tense",
+   "funny",
+   "adrenaline"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "raiders-of-the-lost-ark-1981",
+  "title": "Raiders of the Lost Ark",
+  "year": 1981,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "cast": [
+   "Harrison Ford",
+   "Karen Allen",
+   "Paul Freeman"
+  ],
+  "synopsis": "In 1936 an adventurous archaeologist races rival forces across several continents to recover a legendary ancient relic before it can be used as a weapon.",
+  "language": "English",
+  "runtime_min": 115,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "archaeology",
+   "treasure hunt",
+   "1930s",
+   "rivals"
+  ],
+  "mood": [
+   "adventurous",
+   "thrilling",
+   "playful",
+   "nostalgic"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "jurassic-park-1993",
+  "title": "Jurassic Park",
+  "year": 1993,
+  "genres": [
+   "Sci-Fi",
+   "Adventure",
+   "Thriller"
+  ],
+  "cast": [
+   "Sam Neill",
+   "Laura Dern",
+   "Jeff Goldblum"
+  ],
+  "synopsis": "Scientists invited to preview an island park of living dinosaurs see its security systems fail, leaving them and two children at the mercy of the animals.",
+  "language": "English",
+  "runtime_min": 127,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "dinosaurs",
+   "theme park",
+   "genetic engineering",
+   "escape"
+  ],
+  "mood": [
+   "thrilling",
+   "adventurous",
+   "awe",
+   "tense"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "terminator-2-judgment-day-1991",
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991,
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "cast": [
+   "Arnold Schwarzenegger",
+   "Linda Hamilton",
+   "Edward Furlong"
+  ],
+  "synopsis": "A reprogrammed cyborg is sent back in time to protect a boy and his mother from a more advanced machine that has been dispatched to kill him.",
+  "language": "English",
+  "runtime_min": 137,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "cyborg",
+   "future war",
+   "protector",
+   "chase"
+  ],
+  "mood": [
+   "thrilling",
+   "intense",
+   "adrenaline",
+   "gritty"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "alien-1979",
+  "title": "Alien",
+  "year": 1979,
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "cast": [
+   "Sigourney Weaver",
+   "Tom Skerritt",
+   "John Hurt"
+  ],
+  "synopsis": "The crew of a commercial space freighter answers a distress call and unknowingly brings a deadly creature aboard their ship.",
+  "language": "English",
+  "runtime_min": 117,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "spaceship",
+   "creature",
+   "survival",
+   "claustrophobic"
+  ],
+  "mood": [
+   "scary",
+   "tense",
+   "dark",
+   "suspenseful"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-shining-1980",
+  "title": "The Shining",
+  "year": 1980,
+  "genres": [
+   "Horror"
+  ],
+  "cast": [
+   "Jack Nicholson",
+   "Shelley Duvall",
+   "Danny Lloyd"
+  ],
+  "synopsis": "A writer takes a winter caretaker job at a remote mountain hotel with his wife and young son, and the isolation slowly turns him dangerous.",
+  "language": "English",
+  "runtime_min": 146,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "haunted hotel",
+   "isolation",
+   "madness",
+   "winter"
+  ],
+  "mood": [
+   "scary",
+   "dark",
+   "suspenseful",
+   "melancholic"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "psycho-1960",
+  "title": "Psycho",
+  "year": 1960,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "cast": [
+   "Anthony Perkins",
+   "Janet Leigh",
+   "Vera Miles"
+  ],
+  "synopsis": "A young woman who steals money from her employer stops at a quiet roadside motel, and her disappearance sets off an unsettling search.",
+  "language": "English",
+  "runtime_min": 109,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "motel",
+   "twist",
+   "noir",
+   "black and white"
+  ],
+  "mood": [
+   "suspenseful",
+   "scary",
+   "dark",
+   "tense"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "hereditary-2018",
+  "title": "Hereditary",
+  "year": 2018,
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "cast": [
+   "Toni Collette",
+   "Alex Wolff",
+   "Milly Shapiro"
+  ],
+  "synopsis": "After the death of their secretive grandmother, a grieving family begins to experience disturbing events that point to something far darker in their past.",
+  "language": "English",
+  "runtime_min": 127,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "family grief",
+   "occult",
+   "dread",
+   "psychological"
+  ],
+  "mood": [
+   "scary",
+   "dark",
+   "intense",
+   "melancholic"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong",
+   "themes:grief"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "a-quiet-place-2018",
+  "title": "A Quiet Place",
+  "year": 2018,
+  "genres": [
+   "Horror",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "cast": [
+   "Emily Blunt",
+   "John Krasinski",
+   "Millicent Simmonds"
+  ],
+  "synopsis": "In a world overrun by creatures that hunt by sound, a family tries to stay alive by living in near total silence.",
+  "language": "English",
+  "runtime_min": 90,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "silence",
+   "creatures",
+   "family survival",
+   "sound"
+  ],
+  "mood": [
+   "tense",
+   "scary",
+   "suspenseful",
+   "emotional"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "se7en-1995",
+  "title": "Se7en",
+  "year": 1995,
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Mystery"
+  ],
+  "cast": [
+   "Brad Pitt",
+   "Morgan Freeman",
+   "Gwyneth Paltrow"
+  ],
+  "synopsis": "Two detectives, one near retirement and one newly arrived, pursue a killer whose crimes are staged around the seven deadly sins.",
+  "language": "English",
+  "runtime_min": 127,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "serial killer",
+   "detectives",
+   "seven sins",
+   "rain"
+  ],
+  "mood": [
+   "dark",
+   "tense",
+   "gritty",
+   "suspenseful"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "rear-window-1954",
+  "title": "Rear Window",
+  "year": 1954,
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "cast": [
+   "James Stewart",
+   "Grace Kelly",
+   "Thelma Ritter"
+  ],
+  "synopsis": "A photographer confined to his apartment with a broken leg watches his neighbours across the courtyard and becomes convinced one of them has committed a murder.",
+  "language": "English",
+  "runtime_min": 112,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "voyeurism",
+   "apartment",
+   "murder",
+   "black and white"
+  ],
+  "mood": [
+   "suspenseful",
+   "stylish",
+   "tense",
+   "playful"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "casablanca-1942",
+  "title": "Casablanca",
+  "year": 1942,
+  "genres": [
+   "Drama",
+   "Romance",
+   "War"
+  ],
+  "cast": [
+   "Humphrey Bogart",
+   "Ingrid Bergman",
+   "Paul Henreid"
+  ],
+  "synopsis": "In wartime Morocco a cynical nightclub owner is forced to choose between his feelings and doing the right thing when a lost love arrives seeking help to escape.",
+  "language": "English",
+  "runtime_min": 102,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "wartime",
+   "exile",
+   "nightclub",
+   "sacrifice",
+   "black and white"
+  ],
+  "mood": [
+   "romantic",
+   "bittersweet",
+   "nostalgic",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "titanic-1997",
+  "title": "Titanic",
+  "year": 1997,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "cast": [
+   "Leonardo DiCaprio",
+   "Kate Winslet",
+   "Billy Zane"
+  ],
+  "synopsis": "A young artist and a wealthy young woman from different social classes fall in love aboard a luxury liner on its first and final voyage.",
+  "language": "English",
+  "runtime_min": 194,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "ocean liner",
+   "class divide",
+   "disaster",
+   "love story"
+  ],
+  "mood": [
+   "romantic",
+   "epic",
+   "tearjerker",
+   "emotional"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild",
+   "scary:moderate",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-notebook-2004",
+  "title": "The Notebook",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "cast": [
+   "Ryan Gosling",
+   "Rachel McAdams",
+   "James Garner"
+  ],
+  "synopsis": "An elderly man reads a handwritten love story to a woman in a care home, recounting a summer romance between a mill worker and a rich girl in the 1940s.",
+  "language": "English",
+  "runtime_min": 123,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "summer romance",
+   "memory loss",
+   "class",
+   "letters"
+  ],
+  "mood": [
+   "romantic",
+   "tearjerker",
+   "nostalgic",
+   "heartwarming"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "sexual:moderate",
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "before-sunrise-1995",
+  "title": "Before Sunrise",
+  "year": 1995,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "cast": [
+   "Ethan Hawke",
+   "Julie Delpy",
+   "Andrea Eckert"
+  ],
+  "synopsis": "Two strangers meet on a train and decide to spend one night walking and talking around Vienna before their paths part.",
+  "language": "English",
+  "runtime_min": 101,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "vienna",
+   "conversation",
+   "one night",
+   "strangers"
+  ],
+  "mood": [
+   "romantic",
+   "thoughtful",
+   "nostalgic",
+   "comforting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "eternal-sunshine-of-the-spotless-mind-2004",
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Sci-Fi",
+   "Drama"
+  ],
+  "cast": [
+   "Jim Carrey",
+   "Kate Winslet",
+   "Tom Wilkinson"
+  ],
+  "synopsis": "After a painful breakup, a man undergoes a procedure to erase all memories of his former partner, only to discover how much he wants to keep them.",
+  "language": "English",
+  "runtime_min": 108,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "memory erasure",
+   "breakup",
+   "nonlinear",
+   "love"
+  ],
+  "mood": [
+   "melancholic",
+   "romantic",
+   "mind-bending",
+   "bittersweet"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:strong",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "lost-in-translation-2003",
+  "title": "Lost in Translation",
+  "year": 2003,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "cast": [
+   "Bill Murray",
+   "Scarlett Johansson",
+   "Giovanni Ribisi"
+  ],
+  "synopsis": "Two lonely Americans, a fading film star and a young newlywed, form an unlikely bond over a few sleepless days in Tokyo.",
+  "language": "English",
+  "runtime_min": 102,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "tokyo",
+   "loneliness",
+   "friendship",
+   "jet lag"
+  ],
+  "mood": [
+   "melancholic",
+   "quirky",
+   "romantic",
+   "comforting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "little-miss-sunshine-2006",
+  "title": "Little Miss Sunshine",
+  "year": 2006,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "cast": [
+   "Abigail Breslin",
+   "Greg Kinnear",
+   "Toni Collette"
+  ],
+  "synopsis": "A dysfunctional family piles into an old van and drives across the country to get their young daughter to a beauty pageant.",
+  "language": "English",
+  "runtime_min": 101,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "road trip",
+   "family",
+   "beauty pageant",
+   "dysfunction"
+  ],
+  "mood": [
+   "funny",
+   "heartwarming",
+   "quirky",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:strong",
+   "themes:death"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-princess-bride-1987",
+  "title": "The Princess Bride",
+  "year": 1987,
+  "genres": [
+   "Fantasy",
+   "Adventure",
+   "Comedy"
+  ],
+  "cast": [
+   "Cary Elwes",
+   "Robin Wright",
+   "Mandy Patinkin"
+  ],
+  "synopsis": "A grandfather reads his sick grandson a fairy tale about a farm boy turned pirate who sets out to rescue his true love from a scheming prince.",
+  "language": "English",
+  "runtime_min": 98,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "fairy tale",
+   "sword fights",
+   "true love",
+   "storybook"
+  ],
+  "mood": [
+   "playful",
+   "funny",
+   "romantic",
+   "comforting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "groundhog-day-1993",
+  "title": "Groundhog Day",
+  "year": 1993,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Fantasy"
+  ],
+  "cast": [
+   "Bill Murray",
+   "Andie MacDowell",
+   "Chris Elliott"
+  ],
+  "synopsis": "A cynical television weatherman finds himself reliving the same day in a small town over and over, until he begins to change.",
+  "language": "English",
+  "runtime_min": 101,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "time loop",
+   "small town",
+   "self improvement",
+   "romance"
+  ],
+  "mood": [
+   "funny",
+   "uplifting",
+   "comforting",
+   "hopeful"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "monty-python-and-the-holy-grail-1975",
+  "title": "Monty Python and the Holy Grail",
+  "year": 1975,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "cast": [
+   "Graham Chapman",
+   "John Cleese",
+   "Eric Idle"
+  ],
+  "synopsis": "King Arthur and his knights set out on a quest for the Holy Grail, meeting absurd obstacles on the way in this loose parody of medieval legend.",
+  "language": "English",
+  "runtime_min": 91,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "king arthur",
+   "parody",
+   "absurd",
+   "medieval"
+  ],
+  "mood": [
+   "funny",
+   "absurd",
+   "playful",
+   "quirky"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "airplane-1980",
+  "title": "Airplane!",
+  "year": 1980,
+  "genres": [
+   "Comedy"
+  ],
+  "cast": [
+   "Robert Hays",
+   "Julie Hagerty",
+   "Leslie Nielsen"
+  ],
+  "synopsis": "When the crew of a passenger flight falls ill, a nervous former pilot must land the plane, in a stream of rapid-fire gags and spoofs.",
+  "language": "English",
+  "runtime_min": 87,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "parody",
+   "disaster spoof",
+   "slapstick",
+   "airplane"
+  ],
+  "mood": [
+   "funny",
+   "playful",
+   "absurd",
+   "comforting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "3-idiots-2009",
+  "title": "3 Idiots",
+  "year": 2009,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "R. Madhavan",
+   "Sharman Joshi"
+  ],
+  "synopsis": "Two friends search for their long-lost college companion, recalling how his unconventional approach to learning changed how they saw their engineering school.",
+  "language": "Hindi",
+  "runtime_min": 170,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "engineering college",
+   "friendship",
+   "education",
+   "pressure"
+  ],
+  "mood": [
+   "uplifting",
+   "funny",
+   "inspiring",
+   "heartwarming"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "themes:suicide"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "dangal-2016",
+  "title": "Dangal",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "Sport",
+   "Biography"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Fatima Sana Shaikh",
+   "Sanya Malhotra"
+  ],
+  "synopsis": "A former wrestler trains his two daughters to become champions in a village where girls are not expected to compete.",
+  "language": "Hindi",
+  "runtime_min": 161,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "wrestling",
+   "father daughters",
+   "india",
+   "true story"
+  ],
+  "mood": [
+   "inspiring",
+   "emotional",
+   "uplifting",
+   "intense"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "lagaan-2001",
+  "title": "Lagaan",
+  "year": 2001,
+  "genres": [
+   "Drama",
+   "Sport",
+   "Musical"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Gracy Singh",
+   "Rachel Shelley"
+  ],
+  "synopsis": "In colonial India, villagers facing crippling taxes accept a bet to beat their British rulers at the unfamiliar game of cricket.",
+  "language": "Hindi",
+  "runtime_min": 224,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "cricket",
+   "colonial india",
+   "village",
+   "taxes"
+  ],
+  "mood": [
+   "inspiring",
+   "epic",
+   "uplifting",
+   "hopeful"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "rrr-2022",
+  "title": "RRR",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Drama",
+   "Adventure"
+  ],
+  "cast": [
+   "N. T. Rama Rao Jr.",
+   "Ram Charan",
+   "Alia Bhatt"
+  ],
+  "synopsis": "Two revolutionaries in 1920s India form a deep friendship without knowing they are on opposite sides of a struggle against colonial rule.",
+  "language": "Telugu",
+  "runtime_min": 182,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "friendship",
+   "colonial india",
+   "spectacle",
+   "rebels"
+  ],
+  "mood": [
+   "epic",
+   "thrilling",
+   "adrenaline",
+   "uplifting"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "baahubali-the-beginning-2015",
+  "title": "Baahubali: The Beginning",
+  "year": 2015,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Drama"
+  ],
+  "cast": [
+   "Prabhas",
+   "Rana Daggubati",
+   "Anushka Shetty"
+  ],
+  "synopsis": "A young man raised in a village climbs a great waterfall and discovers a kingdom, a fierce warrior queen and a legacy tied to his true parentage.",
+  "language": "Telugu",
+  "runtime_min": 159,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "kingdom",
+   "warrior",
+   "waterfall",
+   "legend"
+  ],
+  "mood": [
+   "epic",
+   "adventurous",
+   "thrilling",
+   "awe"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "slumdog-millionaire-2008",
+  "title": "Slumdog Millionaire",
+  "year": 2008,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "cast": [
+   "Dev Patel",
+   "Freida Pinto",
+   "Anil Kapoor"
+  ],
+  "synopsis": "A young man from the slums of Mumbai is a contestant on a quiz show, and each answer is linked to a memory from his hard life.",
+  "language": "English",
+  "runtime_min": 120,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "quiz show",
+   "mumbai",
+   "poverty",
+   "destiny"
+  ],
+  "mood": [
+   "hopeful",
+   "emotional",
+   "uplifting",
+   "gritty"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "oldboy-2003",
+  "title": "Oldboy",
+  "year": 2003,
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Action"
+  ],
+  "cast": [
+   "Choi Min-sik",
+   "Yoo Ji-tae",
+   "Kang Hye-jeong"
+  ],
+  "synopsis": "A man mysteriously imprisoned in a room for fifteen years is suddenly released and given five days to find out who locked him up and why.",
+  "language": "Korean",
+  "runtime_min": 120,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "revenge",
+   "imprisonment",
+   "mystery",
+   "twist"
+  ],
+  "mood": [
+   "dark",
+   "intense",
+   "gritty",
+   "suspenseful"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "sexual:strong",
+   "language:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "train-to-busan-2016",
+  "title": "Train to Busan",
+  "year": 2016,
+  "genres": [
+   "Horror",
+   "Action",
+   "Thriller"
+  ],
+  "cast": [
+   "Gong Yoo",
+   "Ma Dong-seok",
+   "Jung Yu-mi"
+  ],
+  "synopsis": "Passengers on a high-speed train fight to survive as a sudden outbreak turns people around them into aggressive infected.",
+  "language": "Korean",
+  "runtime_min": 118,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "zombies",
+   "train",
+   "father daughter",
+   "survival"
+  ],
+  "mood": [
+   "tense",
+   "thrilling",
+   "emotional",
+   "intense"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "scary:strong"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "crouching-tiger-hidden-dragon-2000",
+  "title": "Crouching Tiger, Hidden Dragon",
+  "year": 2000,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Romance"
+  ],
+  "cast": [
+   "Chow Yun-fat",
+   "Michelle Yeoh",
+   "Zhang Ziyi"
+  ],
+  "synopsis": "When a legendary sword is stolen in imperial China, two veteran warriors pursue a young thief whose skills hint at a hidden master.",
+  "language": "Mandarin",
+  "runtime_min": 120,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "martial arts",
+   "sword",
+   "wuxia",
+   "legendary blade"
+  ],
+  "mood": [
+   "romantic",
+   "awe",
+   "stylish",
+   "melancholic"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "seven-samurai-1954",
+  "title": "Seven Samurai",
+  "year": 1954,
+  "genres": [
+   "Action",
+   "Drama",
+   "Adventure"
+  ],
+  "cast": [
+   "Toshiro Mifune",
+   "Takashi Shimura",
+   "Keiko Tsushima"
+  ],
+  "synopsis": "A village of farmers, repeatedly raided by bandits, hires seven masterless samurai to defend it before the harvest.",
+  "language": "Japanese",
+  "runtime_min": 207,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "samurai",
+   "village defence",
+   "bandits",
+   "black and white"
+  ],
+  "mood": [
+   "epic",
+   "gritty",
+   "inspiring",
+   "thoughtful"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "city-of-god-2002",
+  "title": "City of God",
+  "year": 2002,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "cast": [
+   "Alexandre Rodrigues",
+   "Leandro Firmino",
+   "Phellipe Haagensen"
+  ],
+  "synopsis": "Growing up in a violent Rio de Janeiro slum, a young photographer narrates how two boys took very different paths into and out of crime.",
+  "language": "Portuguese",
+  "runtime_min": 130,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "rio de janeiro",
+   "gangs",
+   "favela",
+   "coming of age"
+  ],
+  "mood": [
+   "gritty",
+   "intense",
+   "dark",
+   "thrilling"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "her-2013",
+  "title": "Her",
+  "year": 2013,
+  "genres": [
+   "Romance",
+   "Sci-Fi",
+   "Drama"
+  ],
+  "cast": [
+   "Joaquin Phoenix",
+   "Scarlett Johansson",
+   "Amy Adams"
+  ],
+  "synopsis": "A lonely writer in a near-future city falls in love with an artificially intelligent operating system designed to adapt to its user.",
+  "language": "English",
+  "runtime_min": 126,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "artificial intelligence",
+   "loneliness",
+   "near future",
+   "voice assistant"
+  ],
+  "mood": [
+   "melancholic",
+   "romantic",
+   "thoughtful",
+   "bittersweet"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:moderate",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-truman-show-1998",
+  "title": "The Truman Show",
+  "year": 1998,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "cast": [
+   "Jim Carrey",
+   "Laura Linney",
+   "Ed Harris"
+  ],
+  "synopsis": "A man slowly realises that his entire cheerful town is a set and that his life has been broadcast to the world since birth.",
+  "language": "English",
+  "runtime_min": 103,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "reality tv",
+   "surveillance",
+   "freedom",
+   "small town"
+  ],
+  "mood": [
+   "thoughtful",
+   "funny",
+   "hopeful",
+   "uplifting"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "fight-club-1999",
+  "title": "Fight Club",
+  "year": 1999,
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "cast": [
+   "Brad Pitt",
+   "Edward Norton",
+   "Helena Bonham Carter"
+  ],
+  "synopsis": "A sleepless office worker and a charismatic soap salesman start an underground fighting club that grows into something far bigger than either planned.",
+  "language": "English",
+  "runtime_min": 139,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "insomnia",
+   "underground club",
+   "anarchy",
+   "twist"
+  ],
+  "mood": [
+   "dark",
+   "intense",
+   "gritty",
+   "mind-bending"
+  ],
+  "intensity": 5,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:strong",
+   "sexual:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "genres": [
+   "Fantasy",
+   "Adventure"
+  ],
+  "cast": [
+   "Elijah Wood",
+   "Ian McKellen",
+   "Viggo Mortensen"
+  ],
+  "synopsis": "A young hobbit inherits a powerful ring and sets out with a company of allies to destroy it before the dark lord who made it can reclaim it.",
+  "language": "English",
+  "runtime_min": 178,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "ring",
+   "quest",
+   "fellowship",
+   "middle-earth"
+  ],
+  "mood": [
+   "epic",
+   "adventurous",
+   "awe",
+   "hopeful"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "scary:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "star-wars-a-new-hope-1977",
+  "title": "Star Wars: A New Hope",
+  "year": 1977,
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "cast": [
+   "Mark Hamill",
+   "Harrison Ford",
+   "Carrie Fisher"
+  ],
+  "synopsis": "A farm boy, a smuggler and a princess join a rebellion's desperate effort to destroy a planet-killing battle station.",
+  "language": "English",
+  "runtime_min": 121,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "rebellion",
+   "space opera",
+   "farm boy",
+   "empire"
+  ],
+  "mood": [
+   "adventurous",
+   "hopeful",
+   "playful",
+   "nostalgic"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "harry-potter-and-the-philosopher-s-stone-2001",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Adventure"
+  ],
+  "cast": [
+   "Daniel Radcliffe",
+   "Emma Watson",
+   "Rupert Grint"
+  ],
+  "synopsis": "An orphan boy discovers on his eleventh birthday that he is a wizard and starts at a school of magic where he uncovers a hidden mystery.",
+  "language": "English",
+  "runtime_min": 152,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "wizard school",
+   "magic",
+   "friendship",
+   "mystery"
+  ],
+  "mood": [
+   "whimsical",
+   "adventurous",
+   "heartwarming",
+   "comforting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "paddington-2014",
+  "title": "Paddington",
+  "year": 2014,
+  "genres": [
+   "Family",
+   "Comedy",
+   "Adventure"
+  ],
+  "cast": [
+   "Ben Whishaw",
+   "Hugh Bonneville",
+   "Sally Hawkins"
+  ],
+  "synopsis": "A young bear from Peru arrives in London in search of a new home and is taken in by a kindly family, while a museum taxidermist has other plans for him.",
+  "language": "English",
+  "runtime_min": 95,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "bear",
+   "london",
+   "family",
+   "kindness"
+  ],
+  "mood": [
+   "heartwarming",
+   "comforting",
+   "funny",
+   "uplifting"
+  ],
+  "intensity": 1,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "the-social-network-2010",
+  "title": "The Social Network",
+  "year": 2010,
+  "genres": [
+   "Drama"
+  ],
+  "cast": [
+   "Jesse Eisenberg",
+   "Andrew Garfield",
+   "Justin Timberlake"
+  ],
+  "synopsis": "The story of how a university student's website grew into a global company, and of the friendships and lawsuits it left behind.",
+  "language": "English",
+  "runtime_min": 120,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "startup",
+   "friendship betrayal",
+   "university",
+   "lawsuit"
+  ],
+  "mood": [
+   "tense",
+   "stylish",
+   "cerebral",
+   "gritty"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:moderate",
+   "sexual:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "hidden-figures-2016",
+  "title": "Hidden Figures",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "History",
+   "Biography"
+  ],
+  "cast": [
+   "Taraji P. Henson",
+   "Octavia Spencer",
+   "Janelle Monae"
+  ],
+  "synopsis": "Three mathematicians working at NASA in the early 1960s overcome racial and gender barriers to play key roles in the launch of an astronaut into orbit.",
+  "language": "English",
+  "runtime_min": 127,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "nasa",
+   "mathematicians",
+   "segregation",
+   "space race"
+  ],
+  "mood": [
+   "inspiring",
+   "uplifting",
+   "hopeful",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "themes:racism"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "apollo-13-1995",
+  "title": "Apollo 13",
+  "year": 1995,
+  "genres": [
+   "Drama",
+   "History",
+   "Adventure"
+  ],
+  "cast": [
+   "Tom Hanks",
+   "Kevin Bacon",
+   "Bill Paxton"
+  ],
+  "synopsis": "When an oxygen tank explodes on the way to the moon, astronauts and ground engineers race to bring the damaged spacecraft safely home.",
+  "language": "English",
+  "runtime_min": 140,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "space",
+   "moon mission",
+   "crisis",
+   "true story"
+  ],
+  "mood": [
+   "tense",
+   "inspiring",
+   "hopeful",
+   "thrilling"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "language:mild",
+   "scary:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "soul-2020",
+  "title": "Soul",
+  "year": 2020,
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "cast": [
+   "Jamie Foxx",
+   "Tina Fey",
+   "Graham Norton"
+  ],
+  "synopsis": "A middle school music teacher who longs for his big break falls into a strange realm where souls get ready for life, and learns what it means to truly live.",
+  "language": "English",
+  "runtime_min": 100,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "jazz",
+   "afterlife",
+   "purpose",
+   "music"
+  ],
+  "mood": [
+   "thoughtful",
+   "uplifting",
+   "heartwarming",
+   "emotional"
+  ],
+  "intensity": 2,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "themes:death"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "edge-of-tomorrow-2014",
+  "title": "Edge of Tomorrow",
+  "year": 2014,
+  "genres": [
+   "Sci-Fi",
+   "Action"
+  ],
+  "cast": [
+   "Tom Cruise",
+   "Emily Blunt",
+   "Bill Paxton"
+  ],
+  "synopsis": "A cowardly officer is forced into an alien-invasion battle and finds himself reliving the same day each time he dies, slowly turning into a skilled soldier.",
+  "language": "English",
+  "runtime_min": 113,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "time loop",
+   "alien invasion",
+   "soldier",
+   "combat"
+  ],
+  "mood": [
+   "thrilling",
+   "funny",
+   "adrenaline",
+   "tense"
+  ],
+  "intensity": 4,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:strong",
+   "language:moderate"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ },
+ {
+  "id": "rocky-1976",
+  "title": "Rocky",
+  "year": 1976,
+  "genres": [
+   "Drama",
+   "Sport"
+  ],
+  "cast": [
+   "Sylvester Stallone",
+   "Talia Shire",
+   "Burt Young"
+  ],
+  "synopsis": "A small-time Philadelphia boxer is given a once-in-a-lifetime shot at the heavyweight title, a chance to prove he is more than a nobody.",
+  "language": "English",
+  "runtime_min": 119,
+  "runtime_verified": false,
+  "runtime_source": "editorial estimate from general knowledge - unverified",
+  "rating": null,
+  "rating_source": null,
+  "tags": [
+   "boxing",
+   "underdog",
+   "philadelphia",
+   "romance"
+  ],
+  "mood": [
+   "inspiring",
+   "hopeful",
+   "gritty",
+   "emotional"
+  ],
+  "intensity": 3,
+  "intensity_source": "editorial subjective 1-5 scale",
+  "content_descriptors": [
+   "violence:moderate",
+   "language:mild"
+  ],
+  "content_descriptors_source": "editorial approximation, unverified; omitted category = none assumed",
+  "review_demo": null,
+  "source": "Editorial entry added for this project from general knowledge; synopsis written originally",
+  "poster": {
+   "provider": null,
+   "url": null
+  }
+ }
+]

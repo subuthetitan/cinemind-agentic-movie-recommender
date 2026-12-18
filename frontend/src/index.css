@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/index.css";
+@import "@fontsource-variable/instrument-sans/index.css";
+
+@import "@fontsource-variable/caveat/index.css";
+
+@theme {
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --font-hand: "Caveat Variable", "Segoe Script", cursive;
+  --color-ink: var(--c-ink);
+  --color-panel: var(--c-panel);
+  --color-panel2: var(--c-panel2);
+  --color-line: var(--c-line);
+  --color-text: var(--c-text);
+  --color-mute: var(--c-mute);
+  --color-ember: var(--c-ember);
+  --color-amber: var(--c-amber);
+  --color-lav: var(--c-lav);
+  --color-ok: var(--c-ok);
+  --color-bad: var(--c-bad);
+}
+/* Warm default: ivory paper, chocolate ink, muted burgundy, dusty rose, soft lavender */
+:root { --c-ink: #f5ecdd; --c-panel: #fffaf1; --c-panel2: #f0e4d0; --c-line: #d8c6aa; --c-text: #3a2a22; --c-mute: #7b6858; --c-ember: #7e2a3a; --c-amber: #a8485e;
+  --c-lav: #b9abd0; --c-ok: #4f7a45; --c-bad: #a8392f; --on-ember: #fff6e8; --grain: .07; color-scheme: light; }
+/* Theatre (dark) theme: charcoal screening room */
+[data-theme="dark"] { --c-ink: #17130f; --c-panel: #211c17; --c-panel2: #2b241d; --c-line: #43382d; --c-text: #f1e6d3; --c-mute: #b2a28d; --c-ember: #d4707f; --c-amber: #e8b4bd;
+  --c-lav: #8f82ad; --c-ok: #8fbf7f; --c-bad: #e0766a; --on-ember: #20120f; --grain: .12; color-scheme: dark; }
+html { background: var(--color-ink); }
+body { margin: 0; background: var(--color-ink); color: var(--color-text); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; min-width: 320px; }
+/* paper fibre + film grain: tiny inline SVG noise, no image assets */
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(900px 500px at 90% -10%, color-mix(in srgb, var(--c-amber) 14%, transparent), transparent 60%), radial-gradient(700px 500px at -10% 110%, color-mix(in srgb, var(--c-lav) 18%, transparent), transparent 60%); }
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60; opacity: var(--grain); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
+[data-theme="dark"] body::after { mix-blend-mode: screen; }
+#root { position: relative; z-index: 1; }
+h1,h2,h3,.font-display { font-family: var(--font-display); font-optical-sizing: auto; letter-spacing: -0.01em; }
+.hand { font-family: var(--font-hand); font-size: 1.25em; color: var(--color-amber); line-height: 1.1; }
+:focus-visible { outline: 2px solid var(--color-amber); outline-offset: 2px; border-radius: 4px; }
+::selection { background: color-mix(in srgb, var(--c-amber) 35%, transparent); }
+.perf { position: relative; }
+.perf::before, .perf::after { content: ""; position: absolute; top: 0; bottom: 0; width: 9px; z-index: 2; pointer-events: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 7px, color-mix(in srgb, var(--c-text) 55%, transparent) 7px 13px, transparent 13px 20px); opacity: .5; }
+.perf::before { left: 0; } .perf::after { right: 0; }
+.strip { background: repeating-linear-gradient(90deg, var(--color-line) 0 10px, transparent 10px 18px); height: 4px; opacity: .8; }
+.scroll-x { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x proximity; }
+.scroll-x > * { scroll-snap-align: start; flex: none; }
+.btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; border: 1px solid var(--color-line); background: var(--color-panel2); color: var(--color-text); padding: 8px 14px; border-radius: 8px; font-size: 14px; cursor: pointer; transition: border-color .15s, background .15s; min-height: 38px; }
+.btn:hover { border-color: var(--color-ember); }
+.btn-primary { background: var(--color-ember); color: var(--on-ember); border-color: var(--color-ember); font-weight: 600; }
+.btn-primary:hover { background: var(--color-amber); border-color: var(--color-amber); color: var(--on-ember); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.chip { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--color-line); border-radius: 999px; padding: 3px 10px; font-size: 12px; color: var(--color-mute); background: transparent; }
+.chip-on { border-color: var(--color-ember); color: var(--color-ember); background: color-mix(in srgb, var(--c-ember) 9%, transparent); }
+.panel { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: 16px; box-shadow: 0 1px 0 color-mix(in srgb, var(--c-text) 6%, transparent), 0 10px 24px -18px color-mix(in srgb, var(--c-text) 40%, transparent); }
+.input { background: var(--color-panel); border: 1px solid var(--color-line); color: var(--color-text); border-radius: 8px; padding: 9px 12px; min-height: 40px; width: 100%; font-size: 15px; }
+.input:focus { border-color: var(--color-ember); outline: none; }
+.label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--color-mute); }
+.tag-sim { border: 1px dashed var(--color-amber); color: var(--color-amber); display:inline-block; border-radius: 6px; padding: 2px 8px; font-size: 11px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--color-line); font-size: 13px; vertical-align: top; }
+th { color: var(--color-mute); font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; } }
+.skeleton { background: linear-gradient(90deg, var(--color-panel) 0, var(--color-panel2) 50%, var(--color-panel) 100%); background-size: 200% 100%; animation: sk 1.4s infinite; border-radius: 8px; }
+@keyframes sk { to { background-position: -200% 0; } }
+
+.btn-ghost { background: transparent; }
+.chip-btn { cursor: pointer; font-size: 14px; padding: 7px 14px; color: var(--color-text); background: var(--color-panel); transition: transform .15s, border-color .15s, background .15s; }
+.chip-btn:hover { border-color: var(--color-ember); transform: translateY(-1px); }
+.chip-btn[aria-pressed="true"] { background: var(--color-ember); color: var(--on-ember); border-color: var(--color-ember); }
+.ticket { position: relative; border: 1px dashed var(--color-line); border-radius: 14px; background: var(--color-panel); }
+.ticket::before, .ticket::after { content: ""; position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--color-ink); border: 1px dashed var(--color-line); transform: translateY(-50%); }
+.ticket::before { left: -9px; } .ticket::after { right: -9px; }
+.fallback-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: 100%; width: 100%; padding: 12px; text-align: center; border: 2px double color-mix(in srgb, var(--c-text) 35%, transparent); }
+.page-in { animation: pagein .45s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes pagein { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.reel-spin { animation: spin 2.4s linear infinite; } @keyframes spin { to { transform: rotate(360deg); } }
+.curtain { background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--c-ember) 92%, #000) 0 22px, var(--c-ember) 22px 44px); }
+.sr-only-focusable:focus { position: static; }
+.dim-modal { position: fixed; inset: 0; z-index: 70; background: rgba(15, 9, 7, .82); display: grid; place-items: center; padding: 16px; }
+@media (max-width: 640px) { .dim-modal { padding: 8px; } }

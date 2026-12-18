@@ -1,0 +1,1303 @@
+{
+ "summary": {
+  "baseline": {
+   "hit_at_5": 0.914,
+   "precision_at_5": 0.429,
+   "recall_at_5": 0.545,
+   "mrr": 0.694,
+   "constraint_compliance": 0.5,
+   "grounded": 1.0,
+   "empty_results": 0
+  },
+  "enhanced": {
+   "hit_at_5": 0.971,
+   "precision_at_5": 0.684,
+   "recall_at_5": 0.746,
+   "mrr": 0.895,
+   "constraint_compliance": 1.0,
+   "grounded": 1.0,
+   "empty_results": 0
+  }
+ },
+ "n_queries": 35,
+ "n_constrained": 16,
+ "followups": [
+  {
+   "case": "shorter keeps anchor + enforces runtime",
+   "passed": true
+  },
+  {
+   "case": "'what about animated' switches genre",
+   "passed": true
+  },
+  {
+   "case": "'less intense' lowers intensity cap",
+   "passed": true
+  },
+  {
+   "case": "'remove watched' honours watched list",
+   "passed": true
+  },
+  {
+   "case": "'something else' avoids repeats",
+   "passed": true
+  },
+  {
+   "case": "added runtime keeps earlier mood + enforces cap",
+   "passed": true
+  }
+ ],
+ "followup_pass_rate": 1.0,
+ "exclusion": {
+  "marked": 45,
+  "enhanced_violations": 0,
+  "baseline_violations": 45
+ },
+ "rows": [
+  {
+   "query": "Something like Interstellar, but more hopeful",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 0.3333333333333333,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Interstellar",
+     "Star Wars: A New Hope",
+     "WALL-E",
+     "Arrival",
+     "Oppenheimer"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Martian",
+     "Star Wars: A New Hope",
+     "Contact",
+     "WALL-E",
+     "Arrival"
+    ]
+   }
+  },
+  {
+   "query": "a funny animated movie the whole family can enjoy",
+   "n_relevant": 8,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 0.4,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Up",
+     "Paddington 2",
+     "My Neighbor Totoro",
+     "Paddington",
+     "Toy Story"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Toy Story",
+     "The Incredibles",
+     "My Neighbor Totoro",
+     "Finding Nemo",
+     "Howl's Moving Castle"
+    ]
+   }
+  },
+  {
+   "query": "movies with Tom Hanks",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 0.8,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Apollo 13",
+     "Forrest Gump",
+     "Saving Private Ryan",
+     "Toy Story",
+     "Schindler's List"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 4,
+    "grounded": true,
+    "titles": [
+     "Apollo 13",
+     "Forrest Gump",
+     "Toy Story",
+     "Saving Private Ryan"
+    ]
+   }
+  },
+  {
+   "query": "a mind-bending thriller about dreams or reality",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Inception",
+     "Psycho",
+     "Memento",
+     "La La Land",
+     "Ex Machina"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Inception",
+     "Memento",
+     "Ex Machina",
+     "Psycho",
+     "Blade Runner"
+    ]
+   }
+  },
+  {
+   "query": "scary horror movie",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 0.5,
+    "compliance": 0.8,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Silence of the Lambs",
+     "A Quiet Place",
+     "The Shining",
+     "Get Out",
+     "Psycho"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "A Quiet Place",
+     "The Shining",
+     "Get Out",
+     "Psycho",
+     "Hereditary"
+    ]
+   }
+  },
+  {
+   "query": "romantic movie under two hours",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 0.5,
+    "compliance": 0.6,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Notebook",
+     "Eternal Sunshine of the Spotless Mind",
+     "La La Land",
+     "Lost in Translation",
+     "Casablanca"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Eternal Sunshine of the Spotless Mind",
+     "Lost in Translation",
+     "Casablanca",
+     "Before Sunrise",
+     "Psycho"
+    ]
+   }
+  },
+  {
+   "query": "Korean movies",
+   "n_relevant": 3,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "rr": 1.0,
+    "compliance": 0.4,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Train to Busan",
+     "Crouching Tiger, Hidden Dragon",
+     "Oldboy",
+     "Howl's Moving Castle",
+     "My Neighbor Totoro"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 3,
+    "grounded": true,
+    "titles": [
+     "Train to Busan",
+     "Oldboy",
+     "Parasite"
+    ]
+   }
+  },
+  {
+   "query": "Japanese animation",
+   "n_relevant": 5,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 0.8,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Your Name",
+     "Seven Samurai",
+     "Princess Mononoke",
+     "Howl's Moving Castle",
+     "Baahubali: The Beginning"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Your Name",
+     "Princess Mononoke",
+     "Howl's Moving Castle",
+     "Spirited Away",
+     "My Neighbor Totoro"
+    ]
+   }
+  },
+  {
+   "query": "inspiring sports story",
+   "n_relevant": 3,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Pursuit of Happyness",
+     "Lagaan",
+     "Dangal",
+     "Up",
+     "Slumdog Millionaire"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 3,
+    "grounded": true,
+    "titles": [
+     "Lagaan",
+     "Dangal",
+     "Rocky"
+    ]
+   }
+  },
+  {
+   "query": "feel-good movie about friendship",
+   "n_relevant": 5,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Intouchables",
+     "Good Will Hunting",
+     "Inside Out",
+     "Eternal Sunshine of the Spotless Mind",
+     "Lost in Translation"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Intouchables",
+     "Good Will Hunting",
+     "Inside Out",
+     "Lost in Translation",
+     "Paddington 2"
+    ]
+   }
+  },
+  {
+   "query": "epic fantasy adventure quest",
+   "n_relevant": 5,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Lord of the Rings: The Fellowship of the Ring",
+     "Princess Mononoke",
+     "Baahubali: The Beginning",
+     "Monty Python and the Holy Grail",
+     "Your Name"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Lord of the Rings: The Fellowship of the Ring",
+     "Princess Mononoke",
+     "Baahubali: The Beginning",
+     "Dune",
+     "RRR"
+    ]
+   }
+  },
+  {
+   "query": "time travel comedy",
+   "n_relevant": 3,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Back to the Future",
+     "Airplane!",
+     "Groundhog Day",
+     "The Grand Budapest Hotel",
+     "Up"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Back to the Future",
+     "Airplane!",
+     "Groundhog Day",
+     "The Grand Budapest Hotel",
+     "Monty Python and the Holy Grail"
+    ]
+   }
+  },
+  {
+   "query": "serial killer detective thriller",
+   "n_relevant": 2,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 0.3333333333333333,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Psycho",
+     "Knives Out",
+     "Se7en",
+     "The Silence of the Lambs",
+     "Blade Runner"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Psycho",
+     "Se7en",
+     "Oldboy",
+     "Blade Runner",
+     "The Silence of the Lambs"
+    ]
+   }
+  },
+  {
+   "query": "a whodunit murder mystery",
+   "n_relevant": 2,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.5,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Knives Out",
+     "Se7en",
+     "Hereditary",
+     "Parasite",
+     "Oldboy"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Knives Out",
+     "Se7en",
+     "Oldboy",
+     "Memento",
+     "Rear Window"
+    ]
+   }
+  },
+  {
+   "query": "movies about space survival",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Interstellar",
+     "Gravity",
+     "The Martian",
+     "Alien",
+     "Apollo 13"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Martian",
+     "Interstellar",
+     "Gravity",
+     "Hidden Figures",
+     "Apollo 13"
+    ]
+   }
+  },
+  {
+   "query": "classic film",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "rr": 0.0,
+    "compliance": 0.6,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Cinema Paradiso",
+     "Life Is Beautiful",
+     "Gladiator",
+     "Memento",
+     "Monty Python and the Holy Grail"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.3333333333333333,
+    "recall": 0.2,
+    "rr": 0.3333333333333333,
+    "compliance": 1.0,
+    "n": 3,
+    "grounded": true,
+    "titles": [
+     "Monty Python and the Holy Grail",
+     "Airplane!",
+     "Seven Samurai"
+    ]
+   }
+  },
+  {
+   "query": "dark gritty crime drama about the mafia",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.75,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Goodfellas",
+     "The Godfather",
+     "Pulp Fiction",
+     "Oldboy",
+     "The Silence of the Lambs"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Goodfellas",
+     "The Godfather",
+     "Pulp Fiction",
+     "Parasite",
+     "City of God"
+    ]
+   }
+  },
+  {
+   "query": "uplifting movie about overcoming poverty",
+   "n_relevant": 2,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Pursuit of Happyness",
+     "Slumdog Millionaire",
+     "Cinema Paradiso",
+     "Up",
+     "The Shawshank Redemption"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Pursuit of Happyness",
+     "Slumdog Millionaire",
+     "Lagaan",
+     "Everything Everywhere All at Once",
+     "The Shawshank Redemption"
+    ]
+   }
+  },
+  {
+   "query": "artificial intelligence and robots",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Her",
+     "Ex Machina",
+     "WALL-E",
+     "3 Idiots",
+     "The Matrix"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Her",
+     "WALL-E",
+     "Ex Machina",
+     "3 Idiots",
+     "The Matrix"
+    ]
+   }
+  },
+  {
+   "query": "animated movie under 100 minutes",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.2,
+    "rr": 0.25,
+    "compliance": 0.2,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Princess Mononoke",
+     "Howl's Moving Castle",
+     "Back to the Future",
+     "Toy Story",
+     "Spirited Away"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Toy Story",
+     "Up",
+     "The Lion King",
+     "Inside Out",
+     "My Neighbor Totoro"
+    ]
+   }
+  },
+  {
+   "query": "movies about World War II",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.75,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Schindler's List",
+     "Saving Private Ryan",
+     "Casablanca",
+     "Lost in Translation",
+     "Raiders of the Lost Ark"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Schindler's List",
+     "Saving Private Ryan",
+     "Casablanca",
+     "Pan's Labyrinth",
+     "Life Is Beautiful"
+    ]
+   }
+  },
+  {
+   "query": "something emotional that will make me cry",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Lion King",
+     "Life Is Beautiful",
+     "Up",
+     "The Pursuit of Happyness",
+     "Titanic"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Pursuit of Happyness",
+     "Life Is Beautiful",
+     "Up",
+     "Titanic",
+     "The Lion King"
+    ]
+   }
+  },
+  {
+   "query": "stylish heist or con with a twist",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.5,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Knives Out",
+     "Inception",
+     "Ex Machina",
+     "Your Name",
+     "Up"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.75,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Knives Out",
+     "Inception",
+     "The Prestige",
+     "Dune",
+     "Parasite"
+    ]
+   }
+  },
+  {
+   "query": "Hindi movie",
+   "n_relevant": 3,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "rr": 1.0,
+    "compliance": 0.4,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Lagaan",
+     "RRR",
+     "Baahubali: The Beginning",
+     "Dangal",
+     "Slumdog Millionaire"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 3,
+    "grounded": true,
+    "titles": [
+     "Lagaan",
+     "Dangal",
+     "3 Idiots"
+    ]
+   }
+  },
+  {
+   "query": "action movie with a great chase",
+   "n_relevant": 5,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.2,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Blade Runner",
+     "Mad Max: Fury Road",
+     "Blade Runner 2049",
+     "Up",
+     "Good Will Hunting"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Mad Max: Fury Road",
+     "Die Hard",
+     "Raiders of the Lost Ark",
+     "The Incredibles",
+     "Train to Busan"
+    ]
+   }
+  },
+  {
+   "query": "psychological drama about obsession",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "rr": 0.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Hereditary",
+     "The Pursuit of Happyness",
+     "Memento",
+     "Pan's Labyrinth",
+     "A Quiet Place"
+    ]
+   },
+   "enhanced": {
+    "hit": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "rr": 0.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Hereditary",
+     "The Pursuit of Happyness",
+     "Pan's Labyrinth",
+     "Eternal Sunshine of the Spotless Mind",
+     "The Social Network"
+    ]
+   }
+  },
+  {
+   "query": "cozy comforting movie for a rainy day",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.2,
+    "rr": 0.3333333333333333,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Shining",
+     "A Quiet Place",
+     "My Neighbor Totoro",
+     "Inside Out",
+     "The Notebook"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "My Neighbor Totoro",
+     "The Shining",
+     "A Quiet Place",
+     "Before Sunrise",
+     "Lost in Translation"
+    ]
+   }
+  },
+  {
+   "query": "movies about music and musicians",
+   "n_relevant": 5,
+   "baseline": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "La La Land",
+     "Amadeus",
+     "Soul",
+     "A Quiet Place",
+     "Whiplash"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 0.4,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 2,
+    "grounded": true,
+    "titles": [
+     "Amadeus",
+     "Whiplash"
+    ]
+   }
+  },
+  {
+   "query": "foreign language drama",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.2,
+    "rr": 0.3333333333333333,
+    "compliance": 0.6,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Lost in Translation",
+     "Dangal",
+     "Pan's Labyrinth",
+     "Lagaan",
+     "Arrival"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Dangal",
+     "Pan's Labyrinth",
+     "Lagaan",
+     "Cinema Paradiso",
+     "RRR"
+    ]
+   }
+  },
+  {
+   "query": "science fiction under 100 minutes",
+   "n_relevant": 4,
+   "baseline": {
+    "hit": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "rr": 0.0,
+    "compliance": 0.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Interstellar",
+     "The Martian",
+     "Oppenheimer",
+     "Everything Everywhere All at Once",
+     "Arrival"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 4,
+    "grounded": true,
+    "titles": [
+     "A Quiet Place",
+     "Gravity",
+     "Moon",
+     "WALL-E"
+    ]
+   }
+  },
+  {
+   "query": "thriller but no horror",
+   "n_relevant": 7,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.2,
+    "rr": 0.2,
+    "compliance": 0.2,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Psycho",
+     "The Shining",
+     "A Quiet Place",
+     "Get Out",
+     "The Silence of the Lambs"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.8,
+    "recall": 0.8,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "The Silence of the Lambs",
+     "Memento",
+     "Blade Runner",
+     "Ex Machina",
+     "Parasite"
+    ]
+   }
+  },
+  {
+   "query": "family-friendly adventure",
+   "n_relevant": 6,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 0.4,
+    "rr": 0.5,
+    "compliance": 0.4,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "My Neighbor Totoro",
+     "Paddington",
+     "Up",
+     "A Quiet Place",
+     "Your Name"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Paddington",
+     "The Princess Bride",
+     "Harry Potter and the Philosopher's Stone",
+     "Monty Python and the Holy Grail",
+     "Spider-Man: Into the Spider-Verse"
+    ]
+   }
+  },
+  {
+   "query": "Leonardo DiCaprio movies",
+   "n_relevant": 2,
+   "baseline": {
+    "hit": true,
+    "precision": 0.4,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 0.4,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Titanic",
+     "Inception",
+     "Pulp Fiction",
+     "Life Is Beautiful",
+     "Lost in Translation"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 2,
+    "grounded": true,
+    "titles": [
+     "Inception",
+     "Titanic"
+    ]
+   }
+  },
+  {
+   "query": "funny movie from the 1980s",
+   "n_relevant": 2,
+   "baseline": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.5,
+    "rr": 0.5,
+    "compliance": 0.8,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Airplane!",
+     "Back to the Future",
+     "Blade Runner",
+     "Inside Out",
+     "Die Hard"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 0.2,
+    "recall": 0.5,
+    "rr": 0.5,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Airplane!",
+     "Back to the Future",
+     "Die Hard",
+     "My Neighbor Totoro",
+     "The Shining"
+    ]
+   }
+  },
+  {
+   "query": "recent sci-fi",
+   "n_relevant": 10,
+   "baseline": {
+    "hit": true,
+    "precision": 0.6,
+    "recall": 0.6,
+    "rr": 1.0,
+    "compliance": 0.6,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Ex Machina",
+     "Interstellar",
+     "The Martian",
+     "Contact",
+     "Oppenheimer"
+    ]
+   },
+   "enhanced": {
+    "hit": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "rr": 1.0,
+    "compliance": 1.0,
+    "n": 5,
+    "grounded": true,
+    "titles": [
+     "Ex Machina",
+     "Interstellar",
+     "The Martian",
+     "Blade Runner 2049",
+     "Everything Everywhere All at Once"
+    ]
+   }
+  }
+ ],
+ "embedding": "all-MiniLM-L6-v2"
+}

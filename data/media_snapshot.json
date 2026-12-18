@@ -1,0 +1,1583 @@
+{
+ "meta": {
+  "source": "TMDB",
+  "note": "Cached snapshot of public TMDB identifiers and media paths (no API key). Used only when no TMDB key is configured.",
+  "attribution": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "retrieved_from": "2026-12-18",
+  "retrieved_to": "2026-12-18",
+  "films": 105,
+  "with_poster": 105,
+  "with_trailer": 104,
+  "image_base": "https://image.tmdb.org/t/p/"
+ },
+ "films": {
+  "3-idiots-2009": {
+   "tmdb_id": 20453,
+   "imdb_id": "tt1187043",
+   "poster_path": "/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+   "backdrop_path": "/u7kuUaySqXBVAtqEl9vkTkAzHV9.jpg",
+   "trailer": {
+    "key": "zIKu9k50SDo",
+    "name": "Trailer",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2019-08-12T09:04:52.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:25Z"
+  },
+  "a-quiet-place-2018": {
+   "tmdb_id": 447332,
+   "imdb_id": "tt6644200",
+   "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+   "backdrop_path": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+   "trailer": {
+    "key": "rqEnM25BsNQ",
+    "name": "Final Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-04-02T13:00:04.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:18Z"
+  },
+  "airplane-1980": {
+   "tmdb_id": 813,
+   "imdb_id": "tt0080339",
+   "poster_path": "/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+   "backdrop_path": "/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+   "trailer": {
+    "key": "HMnVs287AJ4",
+    "name": "Airplane! - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2012-05-03T01:11:57.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:25Z"
+  },
+  "alien-1979": {
+   "tmdb_id": 348,
+   "imdb_id": "tt0078748",
+   "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+   "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+   "trailer": {
+    "key": "sVwH0hIvV5k",
+    "name": "Modern Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-10-16T19:00:06.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:16Z"
+  },
+  "amadeus-1984": {
+   "tmdb_id": 279,
+   "imdb_id": "tt0086879",
+   "poster_path": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+   "backdrop_path": "/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+   "trailer": {
+    "key": "ZQV9yySOmhs",
+    "name": "4K Ultra HD Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2025-01-08T21:26:49.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:08Z"
+  },
+  "amelie-2001": {
+   "tmdb_id": 194,
+   "imdb_id": "tt0211915",
+   "poster_path": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+   "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+   "trailer": {
+    "key": "555A7T_kmIc",
+    "name": "25th Anniversary | Official UK & IRE Trailer [Subtitled]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-02-24T12:00:06.000Z"
+   },
+   "retrieved": "2026-12-18T13:22:01Z"
+  },
+  "apollo-13-1995": {
+   "tmdb_id": 568,
+   "imdb_id": "tt0112384",
+   "poster_path": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+   "backdrop_path": "/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+   "trailer": {
+    "key": "B1KJ9XeZuxA",
+    "name": "30th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2025-07-24T16:00:30.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:36Z"
+  },
+  "arrival-2016": {
+   "tmdb_id": 329865,
+   "imdb_id": "tt2543164",
+   "poster_path": "/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+   "backdrop_path": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+   "trailer": {
+    "key": "7W1m5ER3I1Y",
+    "name": "Final Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2016-10-20T15:00:00.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:53Z"
+  },
+  "baahubali-the-beginning-2015": {
+   "tmdb_id": 256040,
+   "imdb_id": "tt2631186",
+   "poster_path": "/9BAjt8nSSms62uOVYn1t3C3dVto.jpg",
+   "backdrop_path": "/e9ZEuHGHZ06AToHlfN1L7nejJ7W.jpg",
+   "trailer": {
+    "key": "gon3cU1bdnk",
+    "name": "Teaser",
+    "type": "Teaser",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-05-30T14:52:35.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:27Z"
+  },
+  "back-to-the-future-1985": {
+   "tmdb_id": 105,
+   "imdb_id": "tt0088763",
+   "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+   "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+   "trailer": {
+    "key": "ez6WQ7IX72U",
+    "name": "40th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2025-08-29T16:01:24.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:54Z"
+  },
+  "before-sunrise-1995": {
+   "tmdb_id": 76,
+   "imdb_id": "tt0112471",
+   "poster_path": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+   "backdrop_path": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+   "trailer": {
+    "key": "jGvcbSabADM",
+    "name": "Original Theatrical Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-01-14T23:39:14.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:21Z"
+  },
+  "blade-runner-1982": {
+   "tmdb_id": 78,
+   "imdb_id": "tt0083658",
+   "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+   "backdrop_path": "/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+   "trailer": {
+    "key": "qoEyZoOTtss",
+    "name": "The Final Cut Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2017-08-11T18:57:14.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:00Z"
+  },
+  "blade-runner-2049-2017": {
+   "tmdb_id": 335984,
+   "imdb_id": "tt1856101",
+   "poster_path": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+   "backdrop_path": "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+   "trailer": {
+    "key": "geFtxCSz8xI",
+    "name": "Official 4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-11-08T18:59:46.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:00Z"
+  },
+  "casablanca-1942": {
+   "tmdb_id": 289,
+   "imdb_id": "tt0034583",
+   "poster_path": "/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+   "backdrop_path": "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+   "trailer": {
+    "key": "MF7JH_54d8c",
+    "name": "4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2022-09-13T15:59:49.000Z"
+   },
+   "retrieved": "2026-12-18T13:22:02Z"
+  },
+  "cinema-paradiso-1988": {
+   "tmdb_id": 11216,
+   "imdb_id": "tt0095765",
+   "poster_path": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+   "backdrop_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+   "trailer": {
+    "key": "JMyVSD6OvO8",
+    "name": "Cinema Paradiso Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-11-30T14:34:17.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:08Z"
+  },
+  "city-of-god-2002": {
+   "tmdb_id": 598,
+   "imdb_id": "tt0317248",
+   "poster_path": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg",
+   "backdrop_path": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+   "trailer": {
+    "key": "dcUOO4Itgmw",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2015-04-29T21:16:39.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:30Z"
+  },
+  "coco-2017": {
+   "tmdb_id": 354912,
+   "imdb_id": "tt2380307",
+   "poster_path": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+   "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+   "trailer": {
+    "key": "Rvr68u6k5sI",
+    "name": "Official Final Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2017-11-06T17:00:02.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:52Z"
+  },
+  "contact-1997": {
+   "tmdb_id": 686,
+   "imdb_id": "tt0118884",
+   "poster_path": "/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+   "backdrop_path": "/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg",
+   "trailer": {
+    "key": "s3hcz8OCd-Q",
+    "name": "Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2014-07-21T21:00:06.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:02Z"
+  },
+  "crouching-tiger-hidden-dragon-2000": {
+   "tmdb_id": 146,
+   "imdb_id": "tt0190332",
+   "poster_path": "/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
+   "backdrop_path": "/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+   "trailer": {
+    "key": "q-HrIQLdaNE",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-01-05T17:00:24.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:29Z"
+  },
+  "dangal-2016": {
+   "tmdb_id": 360814,
+   "imdb_id": "tt5074352",
+   "poster_path": "/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+   "backdrop_path": "/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
+   "trailer": {
+    "key": "x_7YlGv9u1g",
+    "name": "Official Trailer [ENG SUB]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2016-10-20T05:29:24.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:26Z"
+  },
+  "dead-poets-society-1989": {
+   "tmdb_id": 207,
+   "imdb_id": "tt0097165",
+   "poster_path": "/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+   "backdrop_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+   "trailer": {
+    "key": "l8TYfccpdEU",
+    "name": "Dead Poets Society (1989) Theatrical trailer [4K] [FTD-0905]",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2022-09-22T05:00:16.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:06Z"
+  },
+  "die-hard-1988": {
+   "tmdb_id": 562,
+   "imdb_id": "tt0095016",
+   "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+   "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+   "trailer": {
+    "key": "4Wi28Vsi_ZU",
+    "name": "The Greatest Christmas Story",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-12-18T18:51:25.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:14Z"
+  },
+  "dune-2021": {
+   "tmdb_id": 438631,
+   "imdb_id": "tt1160419",
+   "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+   "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+   "trailer": {
+    "key": "w0HgHet0sxg",
+    "name": "Final Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-10-07T16:00:27.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:58Z"
+  },
+  "edge-of-tomorrow-2014": {
+   "tmdb_id": 137113,
+   "imdb_id": "tt1631867",
+   "poster_path": "/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg",
+   "backdrop_path": "/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
+   "trailer": {
+    "key": "eb8wTIcGLgQ",
+    "name": "4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2022-05-20T00:12:40.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:37Z"
+  },
+  "eternal-sunshine-of-the-spotless-mind-2004": {
+   "tmdb_id": 38,
+   "imdb_id": "tt0338013",
+   "poster_path": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+   "backdrop_path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+   "trailer": {
+    "key": "c2e-bj6qy8Y",
+    "name": "Eternal Sunshine of the Spotless Mind Original Trailer Uncut (35mm Scan 4K)",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2023-02-05T03:50:56.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:22Z"
+  },
+  "everything-everywhere-all-at-once-2022": {
+   "tmdb_id": 545611,
+   "imdb_id": "tt6710474",
+   "poster_path": "/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+   "backdrop_path": "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+   "trailer": {
+    "key": "wxN1T1uxQ2g",
+    "name": "Everything Everywhere All At Once | Official Trailer HD | A24",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-12-14T13:57:38.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:57Z"
+  },
+  "ex-machina-2014": {
+   "tmdb_id": 264660,
+   "imdb_id": "tt0470752",
+   "poster_path": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+   "backdrop_path": "/uqOuJ50EtTj7kkDIXP8LCg7G45D.jpg",
+   "trailer": {
+    "key": "sDkEF7Db7Gw",
+    "name": "Ex Machina | Boy Meets Ava | Official HD Trailer 4 | A24",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-05-01T17:30:41.000Z"
+   },
+   "retrieved": "2026-12-18T13:22:02Z"
+  },
+  "fight-club-1999": {
+   "tmdb_id": 550,
+   "imdb_id": "tt0137523",
+   "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+   "backdrop_path": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+   "trailer": {
+    "key": "dfeUzm6KF4g",
+    "name": "20th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2019-10-15T18:59:47.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:32Z"
+  },
+  "finding-nemo-2003": {
+   "tmdb_id": 12,
+   "imdb_id": "tt0266543",
+   "poster_path": "/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+   "backdrop_path": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+   "trailer": {
+    "key": "SPHfeNgogVs",
+    "name": "Finding Nemo 3D Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2012-05-23T00:04:17.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:45Z"
+  },
+  "forrest-gump-1994": {
+   "tmdb_id": 13,
+   "imdb_id": "tt0109830",
+   "poster_path": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+   "backdrop_path": "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+   "trailer": {
+    "key": "Mj9IA9tTfio",
+    "name": "Official 25th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2019-05-08T21:19:18.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:47Z"
+  },
+  "get-out-2017": {
+   "tmdb_id": 419430,
+   "imdb_id": "tt5052448",
+   "poster_path": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+   "backdrop_path": "/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+   "trailer": {
+    "key": "gsB70ZRY-hI",
+    "name": "With Alternate Ending | Trailer | Own it now on 4K, Blu-ray, DVD & Digital",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2017-05-08T23:00:45.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:52Z"
+  },
+  "gladiator-2000": {
+   "tmdb_id": 98,
+   "imdb_id": "tt0172495",
+   "poster_path": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+   "backdrop_path": "/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+   "trailer": {
+    "key": "P5ieIbInFpg",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-06-17T15:59:56.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:54Z"
+  },
+  "good-will-hunting-1997": {
+   "tmdb_id": 489,
+   "imdb_id": "tt0119217",
+   "poster_path": "/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg",
+   "backdrop_path": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+   "trailer": {
+    "key": "ReIJ1lbL-Q8",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-01-14T17:00:03.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:06Z"
+  },
+  "goodfellas-1990": {
+   "tmdb_id": 769,
+   "imdb_id": "tt0099685",
+   "poster_path": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+   "backdrop_path": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+   "trailer": {
+    "key": "PTBRNXGQR9Q",
+    "name": "BFI Re-Release Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2016-12-08T11:59:48.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:04Z"
+  },
+  "gravity-2013": {
+   "tmdb_id": 49047,
+   "imdb_id": "tt1454468",
+   "poster_path": "/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+   "backdrop_path": "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+   "trailer": {
+    "key": "OiTiKOy59o4",
+    "name": "Official Main Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2013-09-04T23:30:25.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:01Z"
+  },
+  "groundhog-day-1993": {
+   "tmdb_id": 137,
+   "imdb_id": "tt0107048",
+   "poster_path": "/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+   "backdrop_path": "/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+   "trailer": {
+    "key": "_ADlbEQG_VA",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-01-22T19:00:05.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:24Z"
+  },
+  "harry-potter-and-the-philosopher-s-stone-2001": {
+   "tmdb_id": 671,
+   "imdb_id": "tt0241527",
+   "poster_path": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+   "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+   "trailer": {
+    "key": "l91Km49W9qI",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-09-24T19:00:19.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:34Z"
+  },
+  "her-2013": {
+   "tmdb_id": 152601,
+   "imdb_id": "tt1798709",
+   "poster_path": "/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+   "backdrop_path": "/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+   "trailer": {
+    "key": "ne6p6MfLBxc",
+    "name": "Official Trailer 2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2013-12-04T00:42:46.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:31Z"
+  },
+  "hereditary-2018": {
+   "tmdb_id": 493922,
+   "imdb_id": "tt7784604",
+   "poster_path": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+   "backdrop_path": "/pS9Aub8MPyQbENblGD8mHeaqMuv.jpg",
+   "trailer": {
+    "key": "MJNR58zaStE",
+    "name": "Official Trailer #2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-04-17T12:59:48.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:17Z"
+  },
+  "hidden-figures-2016": {
+   "tmdb_id": 381284,
+   "imdb_id": "tt4846340",
+   "poster_path": "/9lfz2W2uGjyow3am00rsPJ8iOyq.jpg",
+   "backdrop_path": "/rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg",
+   "trailer": {
+    "key": "5wfrDhgUMGI",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2016-11-16T14:00:07.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:35Z"
+  },
+  "howl-s-moving-castle-2004": {
+   "tmdb_id": 4935,
+   "imdb_id": "tt0347149",
+   "poster_path": "/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+   "backdrop_path": "/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+   "trailer": {
+    "key": "ARCQf2CEr8k",
+    "name": "20th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-09-10T15:01:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:11Z"
+  },
+  "inception-2010": {
+   "tmdb_id": 27205,
+   "imdb_id": "tt1375666",
+   "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+   "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+   "trailer": {
+    "key": "JE9z-gy4De4",
+    "name": "Official New UK Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2010-05-11T15:00:54.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:43Z"
+  },
+  "inside-out-2015": {
+   "tmdb_id": 150540,
+   "imdb_id": "tt2096673",
+   "poster_path": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+   "backdrop_path": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+   "trailer": {
+    "key": "1HFv47QHWJU",
+    "name": "Official US Trailer 2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-03-10T19:00:06.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:11Z"
+  },
+  "interstellar-2014": {
+   "tmdb_id": 157336,
+   "imdb_id": "tt0816692",
+   "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+   "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+   "trailer": {
+    "key": "LY19rHKAaAg",
+    "name": "Trailer 4",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2014-10-01T19:00:20.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:44Z"
+  },
+  "jurassic-park-1993": {
+   "tmdb_id": 329,
+   "imdb_id": "tt0107290",
+   "poster_path": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
+   "backdrop_path": "/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+   "trailer": {
+    "key": "Rz_FvTXa_qY",
+    "name": "30th Anniversary Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-08-08T16:07:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:15Z"
+  },
+  "knives-out-2019": {
+   "tmdb_id": 546554,
+   "imdb_id": "tt8946378",
+   "poster_path": "/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+   "backdrop_path": "/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+   "trailer": {
+    "key": "qOg3AoRc4nI",
+    "name": "Final Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2019-10-28T19:30:40.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:56Z"
+  },
+  "la-la-land-2016": {
+   "tmdb_id": 313369,
+   "imdb_id": "tt3783958",
+   "poster_path": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+   "backdrop_path": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+   "trailer": {
+    "key": "Zfy4rGzZDes",
+    "name": "10th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-10-13T16:00:07.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:50Z"
+  },
+  "lagaan-2001": {
+   "tmdb_id": 19666,
+   "imdb_id": "tt0169102",
+   "poster_path": "/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+   "backdrop_path": "/76VwduxQMkVXOUktps85dE0lLeP.jpg",
+   "trailer": null,
+   "retrieved": "2026-12-18T13:20:26Z"
+  },
+  "life-is-beautiful-1997": {
+   "tmdb_id": 637,
+   "imdb_id": "tt0118799",
+   "poster_path": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+   "backdrop_path": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+   "trailer": {
+    "key": "pAYEQP8gx3w",
+    "name": "Life is Beautiful (1998) Official Trailer - Robert Benigni Movie HD",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2014-05-15T03:33:23.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:07Z"
+  },
+  "little-miss-sunshine-2006": {
+   "tmdb_id": 773,
+   "imdb_id": "tt0449059",
+   "poster_path": "/niNdhTpPHSgw22tK0PLjQMV640v.jpg",
+   "backdrop_path": "/wxY56tl2Rj0GRCQZ9pome0bi7JS.jpg",
+   "trailer": {
+    "key": "oabGaaCLZ5g",
+    "name": "Teaser Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2006-08-01T23:09:05.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:23Z"
+  },
+  "lost-in-translation-2003": {
+   "tmdb_id": 153,
+   "imdb_id": "tt0335266",
+   "poster_path": "/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
+   "backdrop_path": "/6ITVHoipvxAS8luzKtHTbPaHLtT.jpg",
+   "trailer": {
+    "key": "1s4YQqnbnM8",
+    "name": "Lost in Translation - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2011-04-11T21:48:31.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:22Z"
+  },
+  "mad-max-fury-road-2015": {
+   "tmdb_id": 76341,
+   "imdb_id": "tt1392190",
+   "poster_path": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+   "backdrop_path": "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+   "trailer": {
+    "key": "MonFNCgK4WE",
+    "name": "Official Retaliate Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-04-29T16:00:36.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:50Z"
+  },
+  "memento-2000": {
+   "tmdb_id": 77,
+   "imdb_id": "tt0209144",
+   "poster_path": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+   "backdrop_path": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+   "trailer": {
+    "key": "Wyc9TpJxf4A",
+    "name": "Official Restoration Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-09-22T23:11:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:03Z"
+  },
+  "monty-python-and-the-holy-grail-1975": {
+   "tmdb_id": 762,
+   "imdb_id": "tt0071853",
+   "poster_path": "/7nTkHjETdGMYK1phHwDbPsrzbYl.jpg",
+   "backdrop_path": "/1KgXxv6tHXOnakqYvMPvFwYKWiw.jpg",
+   "trailer": {
+    "key": "4b52A3sKz-I",
+    "name": "Trailer Fall 2023",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-10-17T14:00:05.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:24Z"
+  },
+  "moon-2009": {
+   "tmdb_id": 17431,
+   "imdb_id": "tt1182345",
+   "poster_path": "/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+   "backdrop_path": "/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+   "trailer": {
+    "key": "xV5udqNpP94",
+    "name": "Moon - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2013-08-03T08:00:31.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:02Z"
+  },
+  "my-neighbor-totoro-1988": {
+   "tmdb_id": 8392,
+   "imdb_id": "tt0096283",
+   "poster_path": "/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+   "backdrop_path": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+   "trailer": {
+    "key": "_nv94fL_IA8",
+    "name": "Ghibli Fest 2023 - 35th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-03-03T20:04:20.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:10Z"
+  },
+  "oldboy-2003": {
+   "tmdb_id": 670,
+   "imdb_id": "tt0364569",
+   "poster_path": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+   "backdrop_path": "/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+   "trailer": {
+    "key": "tAaBkFChaRg",
+    "name": "Official 20th Anniversary Re-Release Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-05-11T15:59:24.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:28Z"
+  },
+  "oppenheimer-2023": {
+   "tmdb_id": 872585,
+   "imdb_id": "tt15398776",
+   "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+   "backdrop_path": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+   "trailer": {
+    "key": "qiuSBWVdgLI",
+    "name": "Review",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-01-09T16:51:46.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:59Z"
+  },
+  "paddington-2-2017": {
+   "tmdb_id": 346648,
+   "imdb_id": "tt4468740",
+   "poster_path": "/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg",
+   "backdrop_path": "/iJgNOTSBNrC90U2xyYq9ln0b35o.jpg",
+   "trailer": {
+    "key": "07Um1PY_P4o",
+    "name": "PADDINGTON 2 -  US Trailer 2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2017-12-26T17:01:45.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:58Z"
+  },
+  "paddington-2014": {
+   "tmdb_id": 116149,
+   "imdb_id": "tt1109624",
+   "poster_path": "/wpchRGhRhvhtU083PfX2yixXtiw.jpg",
+   "backdrop_path": "/kfofK4GzJsJZhCShqZY438c8Y4Y.jpg",
+   "trailer": {
+    "key": "5HiJSERyg2w",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-10-13T16:00:06.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:34Z"
+  },
+  "pan-s-labyrinth-2006": {
+   "tmdb_id": 1417,
+   "imdb_id": "tt0457430",
+   "poster_path": "/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+   "backdrop_path": "/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
+   "trailer": {
+    "key": "6tYUOAMsydg",
+    "name": "Official 4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-10-25T17:59:47.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:09Z"
+  },
+  "parasite-2019": {
+   "tmdb_id": 496243,
+   "imdb_id": "tt6751668",
+   "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+   "backdrop_path": "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+   "trailer": {
+    "key": "bM9QabAojCg",
+    "name": "B&W Version Official Australian Trailer [Subtitled]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-05-12T04:31:54.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:48Z"
+  },
+  "princess-mononoke-1997": {
+   "tmdb_id": 128,
+   "imdb_id": "tt0119698",
+   "poster_path": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+   "backdrop_path": "/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
+   "trailer": {
+    "key": "I1dHzoRl0sQ",
+    "name": "4K Restoration Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2025-03-11T17:49:44.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:10Z"
+  },
+  "psycho-1960": {
+   "tmdb_id": 539,
+   "imdb_id": "tt0054215",
+   "poster_path": "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+   "backdrop_path": "/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+   "trailer": {
+    "key": "D90QhegiVvo",
+    "name": "Official Reissue Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2022-05-19T09:22:44.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:17Z"
+  },
+  "pulp-fiction-1994": {
+   "tmdb_id": 680,
+   "imdb_id": "tt0110912",
+   "poster_path": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+   "backdrop_path": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+   "trailer": {
+    "key": "tGpTpVyI_OQ",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2014-11-12T16:59:57.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:04Z"
+  },
+  "raiders-of-the-lost-ark-1981": {
+   "tmdb_id": 85,
+   "imdb_id": "tt0082971",
+   "poster_path": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+   "backdrop_path": "/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+   "trailer": {
+    "key": "0xQSIdSRlAk",
+    "name": "Paramount Movies Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-05-11T18:59:53.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:14Z"
+  },
+  "ratatouille-2007": {
+   "tmdb_id": 2062,
+   "imdb_id": "tt0382932",
+   "poster_path": "/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+   "backdrop_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+   "trailer": {
+    "key": "NgsQ8mVkN8w",
+    "name": "Trailer #1",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2017-11-08T23:26:41.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:13Z"
+  },
+  "rear-window-1954": {
+   "tmdb_id": 567,
+   "imdb_id": "tt0047396",
+   "poster_path": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+   "backdrop_path": "/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+   "trailer": {
+    "key": "f9fz8q962Dc",
+    "name": "Rear Window - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2012-11-19T23:29:19.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:19Z"
+  },
+  "rocky-1976": {
+   "tmdb_id": 1366,
+   "imdb_id": "tt0075148",
+   "poster_path": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+   "backdrop_path": "/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+   "trailer": {
+    "key": "dmd9tEt9F30",
+    "name": "50th Anniversary | Official 4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-09-30T17:00:09.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:37Z"
+  },
+  "rrr-2022": {
+   "tmdb_id": 579974,
+   "imdb_id": "tt8178634",
+   "poster_path": "/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
+   "backdrop_path": "/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+   "trailer": {
+    "key": "i4pjiLGUTtk",
+    "name": "Fan Trailer (2023 Fan CelebRRRation Re-release)",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-02-22T20:28:35.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:27Z"
+  },
+  "saving-private-ryan-1998": {
+   "tmdb_id": 857,
+   "imdb_id": "tt0120815",
+   "poster_path": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+   "backdrop_path": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+   "trailer": {
+    "key": "RYExstiQlLc",
+    "name": "Saving Private Ryan - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2012-08-14T17:51:18.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:05Z"
+  },
+  "schindler-s-list-1993": {
+   "tmdb_id": 424,
+   "imdb_id": "tt0108052",
+   "poster_path": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+   "backdrop_path": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+   "trailer": {
+    "key": "mxphAlJID9U",
+    "name": "25th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-08-29T17:00:51.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:05Z"
+  },
+  "se7en-1995": {
+   "tmdb_id": 807,
+   "imdb_id": "tt0114369",
+   "poster_path": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+   "backdrop_path": "/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+   "trailer": {
+    "key": "KPOuJGkpblk",
+    "name": "Official 4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-11-19T19:02:31.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:18Z"
+  },
+  "seven-samurai-1954": {
+   "tmdb_id": 346,
+   "imdb_id": "tt0047478",
+   "poster_path": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+   "backdrop_path": "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+   "trailer": {
+    "key": "RsRN65PlaIM",
+    "name": "BFI 4K Restoration Trailer [Subtitled]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-08-20T10:30:16.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:30Z"
+  },
+  "slumdog-millionaire-2008": {
+   "tmdb_id": 12405,
+   "imdb_id": "tt1010048",
+   "poster_path": "/5leCCi7ZF0CawAfM5Qo2ECKPprc.jpg",
+   "backdrop_path": "/1wZoVT9RJsZmNjg8CecXqSgFUd9.jpg",
+   "trailer": {
+    "key": "AIzbwV7on6Q",
+    "name": "Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2008-10-30T22:52:55.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:28Z"
+  },
+  "soul-2020": {
+   "tmdb_id": 508442,
+   "imdb_id": "tt2948372",
+   "poster_path": "/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+   "backdrop_path": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+   "trailer": {
+    "key": "Gs--6c7Hn_A",
+    "name": "Official Trailer 2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-10-15T00:00:03.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:36Z"
+  },
+  "spider-man-into-the-spider-verse-2018": {
+   "tmdb_id": 324857,
+   "imdb_id": "tt4633694",
+   "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "backdrop_path": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+   "trailer": {
+    "key": "tg52up16eq0",
+    "name": "Official Trailer #2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2018-10-02T13:00:34.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:13Z"
+  },
+  "spirited-away-2001": {
+   "tmdb_id": 129,
+   "imdb_id": "tt0245429",
+   "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+   "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+   "trailer": {
+    "key": "GAp2_0JJskk",
+    "name": "Official Trailer [Subtitled]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-11-23T22:00:09.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:48Z"
+  },
+  "star-wars-a-new-hope-1977": {
+   "tmdb_id": 11,
+   "imdb_id": "tt0076759",
+   "poster_path": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+   "backdrop_path": "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+   "trailer": {
+    "key": "i-vsILeJ8_8",
+    "name": "Teaser Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2013-10-09T19:00:04.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:33Z"
+  },
+  "terminator-2-judgment-day-1991": {
+   "tmdb_id": 280,
+   "imdb_id": "tt0103064",
+   "poster_path": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop_path": "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "trailer": {
+    "key": "BuBD2s2NmEM",
+    "name": "35th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-07-07T12:00:50.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:15Z"
+  },
+  "the-dark-knight-2008": {
+   "tmdb_id": 155,
+   "imdb_id": "tt0468569",
+   "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+   "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+   "trailer": {
+    "key": "LDG9bisJEaI",
+    "name": "Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2013-07-26T21:43:57.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:47Z"
+  },
+  "the-godfather-1972": {
+   "tmdb_id": 238,
+   "imdb_id": "tt0068646",
+   "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+   "backdrop_path": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+   "trailer": {
+    "key": "Ew9ngL1GZvs",
+    "name": "50th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2022-01-13T13:59:54.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:46Z"
+  },
+  "the-grand-budapest-hotel-2014": {
+   "tmdb_id": 120467,
+   "imdb_id": "tt2278388",
+   "poster_path": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+   "backdrop_path": "/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+   "trailer": {
+    "key": "G1jG8HUY4zI",
+    "name": "Official Red Band Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2014-03-12T00:58:51.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:51Z"
+  },
+  "the-incredibles-2004": {
+   "tmdb_id": 9806,
+   "imdb_id": "tt0317705",
+   "poster_path": "/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+   "backdrop_path": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+   "trailer": {
+    "key": "sJCjKQQOqT0",
+    "name": "Trailer #2",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2017-11-10T22:50:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:12Z"
+  },
+  "the-intouchables-2011": {
+   "tmdb_id": 77338,
+   "imdb_id": "tt1675434",
+   "poster_path": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+   "backdrop_path": "/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+   "trailer": {
+    "key": "dvdJ--DV0Uo",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2012-04-02T15:55:54.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:07Z"
+  },
+  "the-lion-king-1994": {
+   "tmdb_id": 8587,
+   "imdb_id": "tt0110357",
+   "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+   "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+   "trailer": {
+    "key": "lFzVJEksoDY",
+    "name": "Original Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2019-11-08T17:00:10.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:49Z"
+  },
+  "the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
+   "tmdb_id": 120,
+   "imdb_id": "tt0120737",
+   "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+   "backdrop_path": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+   "trailer": {
+    "key": "_nZdmwHrcnw",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-12-02T17:33:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:32Z"
+  },
+  "the-martian-2015": {
+   "tmdb_id": 286217,
+   "imdb_id": "tt3659388",
+   "poster_path": "/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+   "backdrop_path": "/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+   "trailer": {
+    "key": "ej3ioOneTy8",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-08-19T12:59:26.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:53Z"
+  },
+  "the-matrix-1999": {
+   "tmdb_id": 603,
+   "imdb_id": "tt0133093",
+   "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+   "backdrop_path": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+   "trailer": {
+    "key": "FVI84Dfx2-I",
+    "name": "Official 25th Anniversary Trailer #3",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-09-17T17:49:33.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:44Z"
+  },
+  "the-notebook-2004": {
+   "tmdb_id": 11036,
+   "imdb_id": "tt0332280",
+   "poster_path": "/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg",
+   "backdrop_path": "/zdXnJqBaGFVtLoPNuMeKfEYUViZ.jpg",
+   "trailer": {
+    "key": "FC6biTjEyZw",
+    "name": "Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2011-01-21T15:30:55.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:21Z"
+  },
+  "the-prestige-2006": {
+   "tmdb_id": 1124,
+   "imdb_id": "tt0482571",
+   "poster_path": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+   "backdrop_path": "/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+   "trailer": {
+    "key": "evIumJkQ8c4",
+    "name": "20th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-12-14T17:00:36.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:03Z"
+  },
+  "the-princess-bride-1987": {
+   "tmdb_id": 2493,
+   "imdb_id": "tt0093779",
+   "poster_path": "/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+   "backdrop_path": "/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+   "trailer": {
+    "key": "KmXptjknRa8",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2020-05-01T22:46:34.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:23Z"
+  },
+  "the-pursuit-of-happyness-2006": {
+   "tmdb_id": 1402,
+   "imdb_id": "tt0454921",
+   "poster_path": "/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg",
+   "backdrop_path": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+   "trailer": {
+    "key": "DMOBlEcRuw8",
+    "name": "The Pursuit of Happyness (2006) Official Trailer 1 - Will Smith Movie",
+    "type": "Trailer",
+    "official": false,
+    "language": "en",
+    "published_at": "2017-02-27T22:28:46.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:57Z"
+  },
+  "the-shawshank-redemption-1994": {
+   "tmdb_id": 278,
+   "imdb_id": "tt0111161",
+   "poster_path": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+   "backdrop_path": "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+   "trailer": {
+    "key": "PLl99DlL6b4",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-07-27T19:59:46.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:46Z"
+  },
+  "the-shining-1980": {
+   "tmdb_id": 694,
+   "imdb_id": "tt0081505",
+   "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+   "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+   "trailer": {
+    "key": "FZQvIJxG9Xs",
+    "name": "4K Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2021-10-22T17:59:50.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:16Z"
+  },
+  "the-silence-of-the-lambs-1991": {
+   "tmdb_id": 274,
+   "imdb_id": "tt0102926",
+   "poster_path": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+   "backdrop_path": "/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+   "trailer": {
+    "key": "6iB21hsprAQ",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-05-08T22:00:04.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:55Z"
+  },
+  "the-social-network-2010": {
+   "tmdb_id": 37799,
+   "imdb_id": "tt1285016",
+   "poster_path": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+   "backdrop_path": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+   "trailer": {
+    "key": "lB95KLmpLR4",
+    "name": "Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2010-07-16T23:46:40.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:35Z"
+  },
+  "the-truman-show-1998": {
+   "tmdb_id": 37165,
+   "imdb_id": "tt0120382",
+   "poster_path": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+   "backdrop_path": "/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+   "trailer": {
+    "key": "N1VlDVRiFrk",
+    "name": "The Truman Show - Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2015-02-03T21:21:49.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:31Z"
+  },
+  "titanic-1997": {
+   "tmdb_id": 597,
+   "imdb_id": "tt0120338",
+   "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+   "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+   "trailer": {
+    "key": "oHY7D7K58BM",
+    "name": "25th Anniversary Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2023-01-10T14:00:01.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:20Z"
+  },
+  "toy-story-1995": {
+   "tmdb_id": 862,
+   "imdb_id": "tt0114709",
+   "poster_path": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+   "backdrop_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+   "trailer": {
+    "key": "CxwTLktovTU",
+    "name": "Original Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2019-11-08T18:00:03.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:45Z"
+  },
+  "train-to-busan-2016": {
+   "tmdb_id": 396535,
+   "imdb_id": "tt5700672",
+   "poster_path": "/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg",
+   "backdrop_path": "/brnfCYyz8EMbBrHgmh8sCwBi5i1.jpg",
+   "trailer": {
+    "key": "4qm59Rcq1Fw",
+    "name": "[부산행] 10주년 기념 공식 예고편",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-08-03T05:00:31.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:29Z"
+  },
+  "up-2009": {
+   "tmdb_id": 14160,
+   "imdb_id": "tt1049413",
+   "poster_path": "/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+   "backdrop_path": "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+   "trailer": {
+    "key": "Ajcdb4FAL7A",
+    "name": "Official Trailer #2",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2009-09-08T16:37:44.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:56Z"
+  },
+  "wall-e-2008": {
+   "tmdb_id": 10681,
+   "imdb_id": "tt0910970",
+   "poster_path": "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+   "backdrop_path": "/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+   "trailer": {
+    "key": "geplBr2fcZc",
+    "name": "Teaser Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2008-06-20T11:50:20.000Z"
+   },
+   "retrieved": "2026-12-18T13:20:12Z"
+  },
+  "whiplash-2014": {
+   "tmdb_id": 244786,
+   "imdb_id": "tt2582802",
+   "poster_path": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+   "backdrop_path": "/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+   "trailer": {
+    "key": "Q7kZy3T6vRM",
+    "name": "10th Anniversary Rerelease Official Trailer",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2024-08-27T18:30:27.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:51Z"
+  },
+  "your-name-2016": {
+   "tmdb_id": 372058,
+   "imdb_id": "tt5311514",
+   "poster_path": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+   "backdrop_path": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+   "trailer": {
+    "key": "RuyHIkXdYf8",
+    "name": "Official Trailer [Subtitled]",
+    "type": "Trailer",
+    "official": true,
+    "language": "en",
+    "published_at": "2026-07-29T18:01:37.000Z"
+   },
+   "retrieved": "2026-12-18T13:19:59Z"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+# EDITORIAL OVERLAY for the 32 original notebook movies. Subjective/approximate; runtimes unverified.
+# title|lang|runtime|intensity|moods|tags|descriptors
+@ORIG
+Inception|English|148|4|mind-bending;cerebral;thrilling;stylish|dreams;heist;subconscious;reality|violence:moderate;language:mild
+Interstellar|English|169|3|epic;emotional;cerebral;awe|space;wormhole;time dilation;father daughter;survival of humanity|violence:none;scary:mild;themes:loss
+The Matrix|English|136|4|thrilling;cerebral;stylish;intense|simulation;hacker;rebellion;philosophy|violence:strong;language:moderate
+Toy Story|English|81|1|heartwarming;playful;funny;nostalgic|toys;friendship;rivalry;childhood|
+Finding Nemo|English|100|2|heartwarming;adventurous;emotional;playful|ocean;father son;rescue;friendship|scary:mild
+The Shawshank Redemption|English|142|3|hopeful;inspiring;emotional;bittersweet|prison;friendship;perseverance;injustice|violence:moderate;language:moderate
+The Godfather|English|175|4|dark;epic;gritty;suspenseful|mafia;family;power;succession|violence:strong;language:moderate
+The Dark Knight|English|152|5|dark;intense;thrilling;gritty|superhero;vigilante;chaos;crime|violence:strong;scary:moderate
+Forrest Gump|English|142|2|heartwarming;uplifting;nostalgic;emotional|american history;friendship;love;destiny|violence:mild;language:mild;sexual:mild
+Parasite|Korean|132|4|dark;suspenseful;stylish;gritty|class;social satire;deception;family|violence:strong;language:moderate;sexual:mild
+Spirited Away|Japanese|125|2|whimsical;awe;adventurous;thoughtful|spirits;coming of age;bathhouse;magic|scary:mild
+The Lion King|English|88|2|emotional;epic;heartwarming;nostalgic|kingdom;grief;responsibility;animals|scary:mild;themes:parent death
+Mad Max: Fury Road|English|120|5|intense;thrilling;gritty;adrenaline|chase;post-apocalypse;desert;rebellion|violence:strong
+La La Land|English|128|2|romantic;bittersweet;nostalgic;uplifting|jazz;los angeles;dreams;musical|language:mild
+The Grand Budapest Hotel|English|99|2|quirky;stylish;funny;playful|hotel;heist;europe;caper|violence:moderate;language:moderate;sexual:mild
+Whiplash|English|106|4|intense;tense;inspiring;gritty|drumming;obsession;mentor;ambition|violence:mild;language:strong
+Get Out|English|104|4|suspenseful;scary;dark;thoughtful|social thriller;race;hypnosis;secret|violence:strong;scary:strong;language:moderate
+Coco|English|105|2|heartwarming;emotional;tearjerker;uplifting|family;music;day of the dead;memory|scary:mild;themes:death
+The Martian|English|144|2|hopeful;funny;uplifting;inspiring|mars;survival;science;rescue|language:moderate
+Arrival|English|116|2|thoughtful;melancholic;cerebral;emotional|aliens;language;time;first contact|violence:mild;themes:grief
+Back to the Future|English|116|2|playful;funny;nostalgic;adventurous|time travel;1980s;parents;inventor|language:mild;sexual:mild
+Amelie|French|122|1|whimsical;quirky;romantic;uplifting|paris;kindness;romance;eccentric|sexual:moderate;language:mild
+Gladiator|English|155|4|epic;gritty;emotional;intense|rome;revenge;arena;empire|violence:strong
+The Silence of the Lambs|English|118|5|dark;suspenseful;scary;intense|serial killer;fbi;psychological|violence:strong;scary:strong;language:strong
+Up|English|96|2|emotional;heartwarming;tearjerker;adventurous|balloons;widower;friendship;adventure|scary:mild;themes:grief
+Knives Out|English|130|2|funny;suspenseful;playful;stylish|whodunit;murder mystery;wealthy family;detective|violence:mild;language:moderate
+Everything Everywhere All at Once|English|139|3|quirky;emotional;mind-bending;uplifting|multiverse;mother daughter;absurd;kung fu|violence:moderate;language:moderate;sexual:mild
+The Pursuit of Happyness|English|117|2|inspiring;hopeful;emotional;uplifting|homelessness;father son;perseverance;finance|language:mild;themes:poverty
+Dune|English|155|3|epic;awe;stylish;suspenseful|desert planet;prophecy;political intrigue;spice|violence:moderate
+Paddington 2|English|103|1|heartwarming;comforting;funny;uplifting|bear;prison;family;kindness|
+Your Name|Japanese|106|2|romantic;emotional;awe;bittersweet|body swap;time;small town;comet|themes:disaster
+Oppenheimer|English|180|4|intense;dark;epic;thoughtful|atomic bomb;physics;history;politics|violence:mild;language:moderate;sexual:moderate
+@NEW
+# title|year|genres|cast|lang|runtime|intensity|moods|tags|descriptors|synopsis
+Blade Runner 2049|2017|Sci-Fi;Drama;Mystery|Ryan Gosling;Harrison Ford;Ana de Armas|English|164|3|melancholic;cerebral;stylish;awe|replicants;dystopia;identity;android|violence:moderate;sexual:moderate;language:moderate|A replicant officer who hunts old android models uncovers a buried secret that could upend the fragile order of a future city, and sets out to find a missing former colleague.
+Blade Runner|1982|Sci-Fi;Thriller|Harrison Ford;Rutger Hauer;Sean Young|English|117|3|dark;melancholic;stylish;cerebral|replicants;noir;dystopia;android|violence:strong;language:mild|In a rain-soaked future city, a retired hunter is called back to track down four artificial humans who have escaped and returned to Earth.
+Ex Machina|2014|Sci-Fi;Thriller|Domhnall Gleeson;Alicia Vikander;Oscar Isaac|English|108|3|suspenseful;cerebral;dark;tense|artificial intelligence;turing test;isolation;manipulation|violence:moderate;sexual:moderate;language:moderate|A young programmer is invited to a reclusive founder's remote home to test whether his newest humanoid creation can truly think and feel.
+Gravity|2013|Sci-Fi;Thriller|Sandra Bullock;George Clooney;Ed Harris|English|91|4|tense;awe;intense;thrilling|space;survival;debris;orbit|violence:none;scary:moderate;themes:grief
+Contact|1997|Sci-Fi;Drama|Jodie Foster;Matthew McConaughey;Tom Skerritt|English|150|2|hopeful;thoughtful;awe;emotional|radio signal;faith and science;alien message;first contact|language:mild;themes:faith|A radio astronomer who has spent years listening for alien signals finally detects a message, and must face a world divided over what to do about it.
+Moon|2009|Sci-Fi;Drama;Mystery|Sam Rockwell;Kevin Spacey;Dominique McElligott|English|97|2|melancholic;thoughtful;suspenseful;cerebral|lunar base;isolation;identity;clone|language:mild|A lone worker nearing the end of a long contract on a lunar mining base begins to suspect that nothing about his situation is what he was told.
+The Prestige|2006|Mystery;Drama;Thriller|Christian Bale;Hugh Jackman;Michael Caine|English|130|3|suspenseful;dark;cerebral;stylish|stage magic;rivalry;obsession;twist|violence:moderate;scary:mild|Two rival stage magicians in Victorian London push their feud to ever darker extremes as each tries to perform the ultimate illusion.
+Memento|2000|Mystery;Thriller|Guy Pearce;Carrie-Anne Moss;Joe Pantoliano|English|113|3|tense;cerebral;dark;mind-bending|memory loss;revenge;nonlinear;noir|violence:moderate;language:moderate;sexual:mild|A man who cannot form new memories uses notes, photographs and tattoos to hunt for the person who harmed his wife.
+Pulp Fiction|1994|Crime;Drama|John Travolta;Samuel L. Jackson;Uma Thurman|English|154|4|stylish;gritty;funny;dark|hitmen;nonlinear;los angeles;dark comedy|violence:strong;language:strong;sexual:moderate|Several loosely connected stories of hitmen, a boxer and a gangster's wife intersect in sharp, darkly funny episodes across Los Angeles.
+Goodfellas|1990|Crime;Drama;Biography|Ray Liotta;Robert De Niro;Joe Pesci|English|145|4|gritty;intense;dark;stylish|mafia;rise and fall;new york;loyalty|violence:strong;language:strong|A young man is drawn into a mob crew in New York and enjoys years of money and status before the lifestyle begins to unravel around him.
+Schindler's List|1993|Drama;History;War|Liam Neeson;Ben Kingsley;Ralph Fiennes|English|195|4|emotional;dark;thoughtful;somber|holocaust;world war ii;courage;true story|violence:strong;sexual:moderate;themes:genocide|A businessman in occupied Poland slowly turns his factory into a refuge, using his money and influence to save hundreds of people from deportation.
+Saving Private Ryan|1998|War;Drama;Action|Tom Hanks;Matt Damon;Tom Sizemore|English|169|5|intense;gritty;emotional;tense|world war ii;d-day;rescue mission;soldiers|violence:strong;language:strong|After the Normandy landings, a squad of soldiers is sent behind enemy lines to bring home a paratrooper whose brothers have all been killed.
+Good Will Hunting|1997|Drama|Robin Williams;Matt Damon;Ben Affleck|English|126|2|emotional;uplifting;hopeful;heartwarming|genius;therapy;friendship;working class|language:strong|A gifted young janitor with a troubled past is steered toward therapy and a better life by a grieving counselor and his loyal friends.
+Dead Poets Society|1989|Drama|Robin Williams;Robert Sean Leonard;Ethan Hawke|English|128|2|inspiring;emotional;nostalgic;bittersweet|boarding school;poetry;teacher;conformity|language:mild;themes:suicide|An unconventional English teacher at a strict boys' school inspires his students to think for themselves, with consequences none of them expected.
+The Intouchables|2011|Comedy;Drama|Francois Cluzet;Omar Sy;Anne Le Ny|French|112|2|uplifting;funny;heartwarming;feel-good|friendship;caregiver;paris;class|language:moderate;sexual:mild|A wealthy man paralysed in an accident hires an irreverent young man from the suburbs as his carer, and an unlikely friendship transforms them both.
+Life Is Beautiful|1997|Comedy;Drama;War|Roberto Benigni;Nicoletta Braschi;Giorgio Cantarini|Italian|116|3|heartwarming;emotional;tearjerker;bittersweet|father son;world war ii;imagination;italy|violence:moderate;themes:holocaust|An Italian bookshop owner uses humour and imagination to shield his young son from the horrors of a wartime camp.
+Cinema Paradiso|1988|Drama;Romance|Philippe Noiret;Salvatore Cascio;Jacques Perrin|Italian|124|2|nostalgic;bittersweet;heartwarming;emotional|cinema;sicily;mentor;first love|sexual:mild|A celebrated filmmaker looks back on his Sicilian childhood and the village projectionist who taught him to love the movies.
+Amadeus|1984|Drama;Music;History|F. Murray Abraham;Tom Hulce;Elizabeth Berridge|English|160|3|dark;stylish;emotional;epic|mozart;jealousy;classical music;vienna|language:mild;sexual:mild|An aging court composer recalls his envy of a brilliant, childish young musician whose effortless genius he can never match.
+Pan's Labyrinth|2006|Fantasy;Drama;War|Ivana Baquero;Sergi Lopez;Maribel Verdu|Spanish|118|4|dark;whimsical;melancholic;awe|fairy tale;spanish civil war;fauns;resistance|violence:strong;scary:strong|In 1944 Spain a young girl escapes the cruelty of her stepfather into a strange underground world where she is set three impossible tasks.
+Princess Mononoke|1997|Animation;Fantasy;Adventure|Yoji Matsuda;Yuriko Ishida;Yuko Tanaka|Japanese|134|3|epic;awe;thoughtful;intense|nature;forest spirits;iron town;war|violence:strong;scary:mild|A young warrior caught in a conflict between a forest's animal gods and an expanding ironworking settlement searches for a way for both to survive.
+My Neighbor Totoro|1988|Animation;Family;Fantasy|Noriko Hidaka;Chika Sakamoto;Hitoshi Takagi|Japanese|86|1|comforting;heartwarming;whimsical;nostalgic|countryside;sisters;forest spirit;childhood|
+Howl's Moving Castle|2004|Animation;Fantasy;Romance|Chieko Baisho;Takuya Kimura;Akihiro Miwa|Japanese|119|2|whimsical;romantic;awe;uplifting|wizard;curse;castle;war|violence:mild;scary:mild|A shy young hat-maker cursed with an old woman's body takes refuge in a wizard's walking castle and gets drawn into his fight against a kingdom at war.
+Inside Out|2015|Animation;Family;Comedy|Amy Poehler;Phyllis Smith;Bill Hader|English|95|2|emotional;heartwarming;funny;tearjerker|emotions;childhood;moving house;memory|themes:sadness|An eleven-year-old girl's feelings, personified inside her head, struggle to guide her through a difficult move to a new city.
+WALL-E|2008|Animation;Sci-Fi;Family|Ben Burtt;Elissa Knight;Jeff Garlin|English|98|1|heartwarming;hopeful;romantic;awe|robot;environment;space;love story|
+The Incredibles|2004|Animation;Family;Action|Craig T. Nelson;Holly Hunter;Samuel L. Jackson|English|115|2|playful;funny;thrilling;uplifting|superheroes;family;secret identity;retirement|violence:mild
+Ratatouille|2007|Animation;Family;Comedy|Patton Oswalt;Lou Romano;Ian Holm|English|111|1|heartwarming;whimsical;funny;uplifting|cooking;paris;rat;dreams|
+Spider-Man: Into the Spider-Verse|2018|Animation;Action;Adventure|Shameik Moore;Jake Johnson;Hailee Steinfeld|English|117|3|stylish;thrilling;funny;uplifting|superhero;multiverse;teen;comic style|violence:mild
+Die Hard|1988|Action;Thriller|Bruce Willis;Alan Rickman;Bonnie Bedelia|English|132|5|thrilling;tense;funny;adrenaline|skyscraper;hostage;christmas;one man|violence:strong;language:strong
+Raiders of the Lost Ark|1981|Action;Adventure|Harrison Ford;Karen Allen;Paul Freeman|English|115|3|adventurous;thrilling;playful;nostalgic|archaeology;treasure hunt;1930s;rivals|violence:moderate;scary:moderate
+Jurassic Park|1993|Sci-Fi;Adventure;Thriller|Sam Neill;Laura Dern;Jeff Goldblum|English|127|3|thrilling;adventurous;awe;tense|dinosaurs;theme park;genetic engineering;escape|violence:moderate;scary:moderate
+Terminator 2: Judgment Day|1991|Action;Sci-Fi|Arnold Schwarzenegger;Linda Hamilton;Edward Furlong|English|137|5|thrilling;intense;adrenaline;gritty|cyborg;future war;protector;chase|violence:strong;language:strong
+Alien|1979|Horror;Sci-Fi|Sigourney Weaver;Tom Skerritt;John Hurt|English|117|5|scary;tense;dark;suspenseful|spaceship;creature;survival;claustrophobic|violence:strong;scary:strong
+The Shining|1980|Horror|Jack Nicholson;Shelley Duvall;Danny Lloyd|English|146|4|scary;dark;suspenseful;melancholic|haunted hotel;isolation;madness;winter|violence:strong;scary:strong
+Psycho|1960|Horror;Thriller|Anthony Perkins;Janet Leigh;Vera Miles|English|109|4|suspenseful;scary;dark;tense|motel;twist;noir;black and white|violence:moderate;scary:moderate
+Hereditary|2018|Horror;Drama|Toni Collette;Alex Wolff;Milly Shapiro|English|127|5|scary;dark;intense;melancholic|family grief;occult;dread;psychological|violence:strong;scary:strong;themes:grief
+A Quiet Place|2018|Horror;Sci-Fi;Thriller|Emily Blunt;John Krasinski;Millicent Simmonds|English|90|4|tense;scary;suspenseful;emotional|silence;creatures;family survival;sound|violence:moderate;scary:strong
+Se7en|1995|Crime;Thriller;Mystery|Brad Pitt;Morgan Freeman;Gwyneth Paltrow|English|127|5|dark;tense;gritty;suspenseful|serial killer;detectives;seven sins;rain|violence:strong;scary:strong;language:strong
+Rear Window|1954|Mystery;Thriller|James Stewart;Grace Kelly;Thelma Ritter|English|112|2|suspenseful;stylish;tense;playful|voyeurism;apartment;murder;black and white|violence:mild
+Casablanca|1942|Drama;Romance;War|Humphrey Bogart;Ingrid Bergman;Paul Henreid|English|102|2|romantic;bittersweet;nostalgic;emotional|wartime;exile;nightclub;sacrifice;black and white|violence:mild
+Titanic|1997|Romance;Drama|Leonardo DiCaprio;Kate Winslet;Billy Zane|English|194|3|romantic;epic;tearjerker;emotional|ocean liner;class divide;disaster;love story|violence:mild;scary:moderate;sexual:moderate
+The Notebook|2004|Romance;Drama|Ryan Gosling;Rachel McAdams;James Garner|English|123|2|romantic;tearjerker;nostalgic;heartwarming|summer romance;memory loss;class;letters|sexual:moderate;language:mild
+Before Sunrise|1995|Romance;Drama|Ethan Hawke;Julie Delpy;Andrea Eckert|English|101|1|romantic;thoughtful;nostalgic;comforting|vienna;conversation;one night;strangers|language:mild
+Eternal Sunshine of the Spotless Mind|2004|Romance;Sci-Fi;Drama|Jim Carrey;Kate Winslet;Tom Wilkinson|English|108|3|melancholic;romantic;mind-bending;bittersweet|memory erasure;breakup;nonlinear;love|language:strong;sexual:moderate
+Lost in Translation|2003|Drama;Comedy;Romance|Bill Murray;Scarlett Johansson;Giovanni Ribisi|English|102|1|melancholic;quirky;romantic;comforting|tokyo;loneliness;friendship;jet lag|language:moderate;sexual:mild
+Little Miss Sunshine|2006|Comedy;Drama|Abigail Breslin;Greg Kinnear;Toni Collette|English|101|2|funny;heartwarming;quirky;uplifting|road trip;family;beauty pageant;dysfunction|language:strong;themes:death
+The Princess Bride|1987|Fantasy;Adventure;Comedy|Cary Elwes;Robin Wright;Mandy Patinkin|English|98|1|playful;funny;romantic;comforting|fairy tale;sword fights;true love;storybook|violence:mild
+Groundhog Day|1993|Comedy;Romance;Fantasy|Bill Murray;Andie MacDowell;Chris Elliott|English|101|1|funny;uplifting;comforting;hopeful|time loop;small town;self improvement;romance|language:mild
+Monty Python and the Holy Grail|1975|Comedy;Adventure|Graham Chapman;John Cleese;Eric Idle|English|91|1|funny;absurd;playful;quirky|king arthur;parody;absurd;medieval|violence:mild
+Airplane!|1980|Comedy|Robert Hays;Julie Hagerty;Leslie Nielsen|English|87|1|funny;playful;absurd;comforting|parody;disaster spoof;slapstick;airplane|language:mild;sexual:mild
+3 Idiots|2009|Comedy;Drama|Aamir Khan;R. Madhavan;Sharman Joshi|Hindi|170|2|uplifting;funny;inspiring;heartwarming|engineering college;friendship;education;pressure|language:mild;themes:suicide
+Dangal|2016|Drama;Sport;Biography|Aamir Khan;Fatima Sana Shaikh;Sanya Malhotra|Hindi|161|3|inspiring;emotional;uplifting;intense|wrestling;father daughters;india;true story|violence:mild
+Lagaan|2001|Drama;Sport;Musical|Aamir Khan;Gracy Singh;Rachel Shelley|Hindi|224|2|inspiring;epic;uplifting;hopeful|cricket;colonial india;village;taxes|violence:mild
+RRR|2022|Action;Drama;Adventure|N. T. Rama Rao Jr.;Ram Charan;Alia Bhatt|Telugu|182|4|epic;thrilling;adrenaline;uplifting|friendship;colonial india;spectacle;rebels|violence:strong
+Baahubali: The Beginning|2015|Action;Fantasy;Drama|Prabhas;Rana Daggubati;Anushka Shetty|Telugu|159|3|epic;adventurous;thrilling;awe|kingdom;warrior;waterfall;legend|violence:strong
+Slumdog Millionaire|2008|Drama;Romance|Dev Patel;Freida Pinto;Anil Kapoor|English|120|3|hopeful;emotional;uplifting;gritty|quiz show;mumbai;poverty;destiny|violence:strong;language:moderate
+Oldboy|2003|Thriller;Mystery;Action|Choi Min-sik;Yoo Ji-tae;Kang Hye-jeong|Korean|120|5|dark;intense;gritty;suspenseful|revenge;imprisonment;mystery;twist|violence:strong;sexual:strong;language:strong
+Train to Busan|2016|Horror;Action;Thriller|Gong Yoo;Ma Dong-seok;Jung Yu-mi|Korean|118|5|tense;thrilling;emotional;intense|zombies;train;father daughter;survival|violence:strong;scary:strong
+Crouching Tiger, Hidden Dragon|2000|Action;Adventure;Romance|Chow Yun-fat;Michelle Yeoh;Zhang Ziyi|Mandarin|120|3|romantic;awe;stylish;melancholic|martial arts;sword;wuxia;legendary blade|violence:moderate
+Seven Samurai|1954|Action;Drama;Adventure|Toshiro Mifune;Takashi Shimura;Keiko Tsushima|Japanese|207|3|epic;gritty;inspiring;thoughtful|samurai;village defence;bandits;black and white|violence:moderate
+City of God|2002|Crime;Drama|Alexandre Rodrigues;Leandro Firmino;Phellipe Haagensen|Portuguese|130|5|gritty;intense;dark;thrilling|rio de janeiro;gangs;favela;coming of age|violence:strong;language:strong;sexual:moderate
+Her|2013|Romance;Sci-Fi;Drama|Joaquin Phoenix;Scarlett Johansson;Amy Adams|English|126|1|melancholic;romantic;thoughtful;bittersweet|artificial intelligence;loneliness;near future;voice assistant|language:moderate;sexual:moderate
+The Truman Show|1998|Comedy;Drama;Sci-Fi|Jim Carrey;Laura Linney;Ed Harris|English|103|2|thoughtful;funny;hopeful;uplifting|reality tv;surveillance;freedom;small town|language:mild
+Fight Club|1999|Drama;Thriller|Brad Pitt;Edward Norton;Helena Bonham Carter|English|139|5|dark;intense;gritty;mind-bending|insomnia;underground club;anarchy;twist|violence:strong;language:strong;sexual:moderate
+The Lord of the Rings: The Fellowship of the Ring|2001|Fantasy;Adventure|Elijah Wood;Ian McKellen;Viggo Mortensen|English|178|3|epic;adventurous;awe;hopeful|ring;quest;fellowship;middle-earth|violence:moderate;scary:moderate
+Star Wars: A New Hope|1977|Sci-Fi;Adventure|Mark Hamill;Harrison Ford;Carrie Fisher|English|121|2|adventurous;hopeful;playful;nostalgic|rebellion;space opera;farm boy;empire|violence:mild
+Harry Potter and the Philosopher's Stone|2001|Fantasy;Family;Adventure|Daniel Radcliffe;Emma Watson;Rupert Grint|English|152|1|whimsical;adventurous;heartwarming;comforting|wizard school;magic;friendship;mystery|scary:mild
+Paddington|2014|Family;Comedy;Adventure|Ben Whishaw;Hugh Bonneville;Sally Hawkins|English|95|1|heartwarming;comforting;funny;uplifting|bear;london;family;kindness|scary:mild
+The Social Network|2010|Drama|Jesse Eisenberg;Andrew Garfield;Justin Timberlake|English|120|2|tense;stylish;cerebral;gritty|startup;friendship betrayal;university;lawsuit|language:moderate;sexual:mild
+Hidden Figures|2016|Drama;History;Biography|Taraji P. Henson;Octavia Spencer;Janelle Monae|English|127|2|inspiring;uplifting;hopeful;emotional|nasa;mathematicians;segregation;space race|language:mild;themes:racism
+Apollo 13|1995|Drama;History;Adventure|Tom Hanks;Kevin Bacon;Bill Paxton|English|140|3|tense;inspiring;hopeful;thrilling|space;moon mission;crisis;true story|language:mild;scary:mild
+Soul|2020|Animation;Family;Comedy|Jamie Foxx;Tina Fey;Graham Norton|English|100|2|thoughtful;uplifting;heartwarming;emotional|jazz;afterlife;purpose;music|themes:death
+Edge of Tomorrow|2014|Sci-Fi;Action|Tom Cruise;Emily Blunt;Bill Paxton|English|113|4|thrilling;funny;adrenaline;tense|time loop;alien invasion;soldier;combat|violence:strong;language:moderate
+Rocky|1976|Drama;Sport|Sylvester Stallone;Talia Shire;Burt Young|English|119|3|inspiring;hopeful;gritty;emotional|boxing;underdog;philadelphia;romance|violence:moderate;language:mild
