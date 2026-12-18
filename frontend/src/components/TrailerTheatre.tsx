@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { Bookmark, Clapperboard, ExternalLink, Star, ThumbsDown, X } from 'lucide-react'
 import { Movie } from '../api'
@@ -26,7 +27,8 @@ export default function TrailerTheatre({ m, onClose }: { m: Movie; onClose: () =
     return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = ''; (prev.current as HTMLElement | null)?.focus?.() }
   }, [onClose])
   const t = media?.trailer
-  return (
+  // Portal to <body>: a transformed ancestor (page-in animation) would otherwise turn position:fixed into position:absolute and push the dialog off-screen
+  return createPortal((
     <div className="dim-modal" onMouseDown={e => { if (e.target === e.currentTarget) onClose() }} data-testid="theatre">
       <div ref={ref} role="dialog" aria-modal="true" aria-label={`Trailer theatre: ${m.title}`} className="panel max-h-full w-full max-w-[920px] overflow-y-auto p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
@@ -53,5 +55,5 @@ export default function TrailerTheatre({ m, onClose }: { m: Movie; onClose: () =
         </div>
       </div>
     </div>
-  )
+  ), document.body)
 }
