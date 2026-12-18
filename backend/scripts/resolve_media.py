@@ -3,7 +3,7 @@ r"""Resolve posters / official trailers / ratings for all films and write the au
 Usage:  .venv\Scripts\python backend\scripts\resolve_media.py [--limit N] [--force]
 * With TMDB_API_KEY (or TMDB_READ_ACCESS_TOKEN) set in .env: resolves every film via TMDB (title+year verified), caches results in
   backend/.runtime/cinemind.db (media_cache) and OMDb ratings if OMDB_API_KEY is set.
-* Without a key: NOTHING is fetched or invented. The audit is still written and honestly shows 0% resolved.
+* Without a key: NOTHING is fetched or invented. The audit reports the committed snapshot (data/media_snapshot.json) if present, else 0% resolved.
 Outputs: docs/MEDIA_AUDIT.md and docs/TRAILER_COVERAGE_AUDIT.md
 """
 import argparse, sys, time
@@ -32,7 +32,8 @@ def main():
     n = len(rows); stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     c = lambda k: sum(1 for r in rows if r[k]); res = sum(1 for r in rows if r["state"] == "resolved")
     mode = ("LIVE: keys present, results fetched from TMDB" + (" and OMDb" if omdb_configured() else " (OMDb not configured: no IMDb / Rotten Tomatoes ratings)")) if tmdb_configured() else \
-           "NO KEY: TMDB_API_KEY is not set in this environment, so nothing was resolved. Every figure below is 0 by construction, not a measured failure."
+           ("NO KEY: figures come from the committed snapshot data/media_snapshot.json (cached TMDB data); nothing was fetched." if ms.status()["snapshot_available"] else
+            "NO KEY: TMDB_API_KEY is not set in this environment, so nothing was resolved. Every figure below is 0 by construction, not a measured failure.")
     head = f"Generated {stamp} by backend/scripts/resolve_media.py\n\n**Mode:** {mode}\n\n"
     (DOC / "MEDIA_AUDIT.md").write_text(
         "# Media audit (posters, canonical ids, ratings)\n\n" + head +
