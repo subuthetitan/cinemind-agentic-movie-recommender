@@ -34,7 +34,7 @@ function Wait-Http($url, $secs) {
   while ((Get-Date) -lt $end) { try { $r = Invoke-WebRequest -UseBasicParsing -Uri $url -TimeoutSec 3; if ($r.StatusCode -eq 200) { return $true } } catch { }; Start-Sleep -Milliseconds 700 }
   return $false
 }
-Start-Svc 'backend' 8103 $py @('-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8103','--app-dir',(Join-Path $root 'backend')) $root
+Start-Svc 'backend' 8103 $py @('-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8103','--app-dir',('"' + (Join-Path $root 'backend') + '"')) $root
 Start-Svc 'frontend' 3103 'node' @("`"$vite`"",'preview','--port','3103','--strictPort','--host','127.0.0.1') (Join-Path $root 'frontend')
 if ($NoWait) { Write-Host 'nowait: not waiting for health checks.'; exit 0 }
 Write-Host 'Waiting for the API (first start loads the embedding model; can take ~30-60 s)...'
