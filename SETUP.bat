@@ -45,8 +45,9 @@ if not exist ".venv\Scripts\python.exe" (
 set "REQ=backend\requirements.txt"
 if "%DEV%"=="1" set "REQ=backend\requirements-dev.txt"
 set "HASH="
-for /f "skip=1 tokens=* delims=" %%H in ('certutil -hashfile "%REQ%" SHA1 ^| findstr /v ":"') do if not defined HASH set "HASH=%%H"
-set "OLD="
+for /f "tokens=* delims=" %%H in ('certutil -hashfile "%REQ%" SHA1 ^| findstr /v ":"') do if not defined HASH set "HASH=%%H"
+if not defined HASH set "HASH=nohash"
+set "OLD=unset"
 if exist ".venv\.req.sha1" set /p OLD=<".venv\.req.sha1"
 if not "%HASH%"=="%OLD%" (
   echo [setup] Installing Python packages from %REQ% ^(torch and chromadb are large; please wait^) ...
