@@ -14,7 +14,7 @@
 | runtime_min | author's general knowledge; `runtime_verified: false`, `runtime_source: "editorial estimate from general knowledge - unverified"` (the notebook had no runtime) | approximate, may differ by edition |
 | mood[], intensity (1-5), tags[] | editorial, subjective | opinion, used for ranking only |
 | content_descriptors[] | editorial approximation (e.g. `violence:strong`); omitted category = none assumed | unverified; "family-friendly" is derived from them, not from any official rating |
-| poster | optional TMDB/OMDb via server env keys, cached on disk; else deterministic generated SVG | attribution shown when real posters are used |
+| poster, backdrop, trailer | TMDB: committed snapshot `data/media_snapshot.json` (retrieved 2026-12-18 with a real key, ids matched on title + year), or live TMDB when a key is set; films without media get a labelled generated SVG card | TMDB attribution shown; artwork and trailers belong to their rights holders and are referenced, not redistributed |
 
 Disclosure in the UI: runtime shows "~" and "unverified editorial estimate"; mood/intensity/descriptors are tagged "editorial"; ratings are marked with "*" (approximate). Where a fact is unknown the API/UI says "unknown" (null) rather than guessing.
 

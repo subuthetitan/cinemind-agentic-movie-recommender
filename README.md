@@ -130,8 +130,8 @@ docs/               ARCHITECTURE, DEMO_GUIDE, DATA_PROVENANCE, EVALUATION, CINEM
 
 ## Testing
 Verified on this project (Windows, Python 3.13, Node 22):
-* `.venv\Scripts\python -m pytest tests --ignore=tests/e2e`: **TESTCOUNT_PLACEHOLDER**. Includes the snapshot path: file completeness and key-freeness, no-network serving, labels, live-key precedence and fallback, and the API endpoints.
-* With the app running: `.venv\Scripts\python -m pytest tests/e2e -p no:cacheprovider` (needs `SETUP.bat dev`): **E2E_PLACEHOLDER**.
+* `.venv\Scripts\python -m pytest tests --ignore=tests/e2e`: **52 passed**. Includes the snapshot path: file completeness and key-freeness, no-network serving, labels, live-key precedence and fallback, and the API endpoints.
+* With the app running: `.venv\Scripts\python -m pytest tests/e2e -p no:cacheprovider` (needs `SETUP.bat dev`): **9 passed** (the 16-step acceptance flow runs against the cached snapshot, plus the original demo-flow and layout tests).
 * `npm run build` runs `tsc --noEmit` and the Vite build (part of `SETUP.bat`).
 * Retrieval evaluation on 35 hand-labelled queries (offline mode): see [docs/EVALUATION.md](docs/EVALUATION.md). The set is small, labelled by the author, and indicative rather than a benchmark.
 

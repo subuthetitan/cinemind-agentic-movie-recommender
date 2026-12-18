@@ -2,6 +2,8 @@
 
 Generated 2026-12-18 13:22 UTC by backend/scripts/resolve_media.py
 
+**Note:** this audit was produced on 2026-12-18 with a real TMDB key. Its results are the source of `data/media_snapshot.json`, which is what a fresh clone (no key) serves. Re-running `backend/scripts/resolve_media.py` without a key reports 0 resolved by construction.
+
 **Mode:** LIVE: keys present, results fetched from TMDB (OMDb not configured: no IMDb / Rotten Tomatoes ratings)
 
 | Metric | Count | % |

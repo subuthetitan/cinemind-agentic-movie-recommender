@@ -36,7 +36,7 @@
 
 **Q: How does feedback change recommendations?** Journal feelings map to desired feelings (`CATEGORY_TO_FEELING`); candidates whose DNA is close to a film that delivered the feeling you now want get the `feedback` component; ratings >=4 / <=2 act as like / dislike; watched films are excluded.
 
-**Q: Why are there no real posters/trailers/ratings in the demo?** No API key was available. The system is key-driven and tested with mocked HTTP; unavailable states are explicit. Letterboxd and RT audience scores have no permitted API, so they are links only. TMDB score is never labelled IMDb.
+**Q: Where do the posters and trailers come from, and why are there no IMDb / Rotten Tomatoes scores?** Posters and trailers come from TMDB. A real TMDB run (105/105 films matched on title and year) was exported to `data/media_snapshot.json`, which the app serves, labelled `Cached (retrieved 2026-12-18) - TMDB`, when no key is configured; a key switches to live data. IMDb and Rotten Tomatoes critics scores need an OMDb key and are shown as "needs OMDB_API_KEY". The live-provider code is otherwise tested with mocked HTTP; unavailable states are explicit. Letterboxd and RT audience scores have no permitted API, so they are links only. TMDB score is never labelled IMDb.
 
 **Q: Fairness in the matchmaker?** Hard exclusions per person first, then 0.5*min + 0.35*mean + 0.15*shared, with a per-film note on who compromises most. Local profiles only.
 
