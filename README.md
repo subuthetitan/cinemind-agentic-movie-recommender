@@ -64,7 +64,7 @@ Python 3.10+ (tested on 3.13), FastAPI, Pydantic, LangGraph, langchain-core tool
 
 ## Quick start (clone, setup, run)
 ```
-git clone https://github.com/<your-account>/cinemind-agentic-movie-recommender.git
+git clone https://github.com/subuthetitan/cinemind-agentic-movie-recommender.git
 cd cinemind-agentic-movie-recommender
 ```
 1. Double-click **`SETUP.bat`**. It checks Python and Node, creates `.venv`, installs the pinned Python packages, downloads the embedding model, runs `npm ci`, builds the UI and initialises the local database. **The first run installs torch and ChromaDB and downloads the model: expect roughly 5 to 15 minutes.**
